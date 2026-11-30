@@ -30,6 +30,7 @@ Minimal capture list for agent chat, custom agents, and Feed.
 | `images/ai-and-agents/skills-slash-menu.png` | `skills.mdx`, "Use a skill in chat" | Pasted screenshot of the / menu in chat |
 | `videos/ai-and-agents/modeling-with-ai.mp4` | `ai-assistant/modeling-with-ai.mdx`, intro | `modelling_local.mp4` (audio removed, compressed) |
 | `videos/ai-and-agents/reporting-with-ai.mp4` | `ai-assistant/reporting-with-ai.mdx`, intro | `dashboarding in oculon_local.mp4` (audio removed, compressed) |
+| `images/ai-and-agents/feed-list.png` | `feed.mdx`, intro | Pasted screenshot of Feed on the Needs you tab |
 
 ## Recapture later
 
@@ -41,7 +42,6 @@ Minimal capture list for agent chat, custom agents, and Feed.
 | File | Page | What to show |
 |---|---|---|
 | `agent-workspace.png` | `custom-agents.mdx` | An agent's chat with a successful run card and **Agent info** open |
-| `feed-list.png` | `feed.mdx` | The Feed with 4–5 cards, one marked **Pending approval** |
 | `feed-card-detail.png` | `feed.mdx` | One card open with **Approve** and a note |
 
 Optional: `feed-approve.mp4`, about 20 seconds of opening a card, approving it, and marking it resolved.
