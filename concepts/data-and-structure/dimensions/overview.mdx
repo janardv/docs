@@ -1,0 +1,98 @@
+---
+title: Overview
+description: Understand what a dimension is, where it lives in your workspace, and how it connects to models, Transactions, and boards.
+icon: circle-question-mark
+sidebarTitle: Overview
+---
+
+A dimension is a shared category you use to break the same metric into more detailed parts. For example, a `Location` dimension with the values `New York`, `London`, `Remote`, `Dubai`, and `Mumbai` lets one `Revenue` variable show revenue for each location.
+
+Each dimension has its own page in the Library. Every value is a row, and columns can add details about each value, such as the customer it belongs to or its status.
+
+<Frame caption="A Location dimension in the Library">
+  <img
+    src="/images/start-here/dimension-overview.png"
+    alt="Location dimension open from Library / Dimensions in its Full dimension view. Rows for New York, London, Remote, Dubai, and Mumbai have a Customers column with values such as Rabbit Inc., Barry Intl., and Waree Industries, and a Status column showing ACTIVE for some locations. A + New Value control sits below the rows and + Add sits at the end of the column headers."
+  />
+</Frame>
+
+## Why dimensions matter
+
+Without dimensions, you would need a separate variable for every region, product, or department. With a dimension, you keep one variable and break it down by category. Formulas, filters, and reports then work across every value of that dimension.
+
+## Where dimensions live
+
+Dimensions belong to the workspace, not to a space. Any model in the workspace can use the same dimension. You find and manage every dimension on the **Dimensions** tab of the **Library**.
+
+Because a dimension is shared, a change to its values affects every model, Transactions, and board that uses it.
+
+## What a dimension contains
+
+- **Values.** The items in the category, such as `EMEA` and `APAC`. See [Dimension values](/concepts/data-and-structure/dimensions/dimension-values).
+- **Columns.** Extra information about each value. A column can be a variable, such as a `Monthly Rent` amount, a link to another dimension, such as each `Employee` belonging to a `Department`, or a property, such as an owner or a file. See [Dimension operations](/concepts/data-and-structure/dimensions/dimension-operations).
+- **Views.** Saved ways of looking at the dimension, with their own filters, sorting, and grouping.
+
+## How dimensions connect to the rest of Oculon
+
+- **Models.** You link a dimension to a model through one of the dimension's views. Variables in that model can then be broken down by the dimension. See [Using dimensions with variables](/concepts/data-and-structure/dimensions/using-dimensions-with-variables).
+- **Transactions.** A **Segment by** field in Transactions maps a source field, such as `Region`, to a dimension. This lets models break Transactions data down by the same categories. See [What is a transaction](/concepts/data-and-structure/transactions/overview).
+- **Boards.** Charts and tables can break down or filter dimensioned data. You can also embed a dimension on a board with a [dimension block](/concepts/analysis-and-reporting/boards/dimension-block).
+
+## Dimension header actions
+
+On a dimension page, page-level actions sit in the header. In fullscreen, use **⋮**. In other layouts, comments may also appear as a dedicated header control.
+
+### ⋮ menu
+
+| Action | What it does |
+| :--- | :--- |
+| **Copy Link** | Copies a URL that opens this dimension |
+| **Rename** | Changes the dimension title |
+| **View comments** | Opens the [Comments](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration) panel |
+| **Delete** | Removes the dimension (confirm after checking models and Transactions that use it) |
+
+Dimensions do not offer **Copy to**, **Move to**, or **History** in the **⋮** menu. Linked dimension pages can hide delete.
+
+### Share, Publish, and Export
+
+Select **Share** for item access. When publishing and exports are enabled, use the **Publish** and **Export** tabs in the same dialog. See [Publishing](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing) and [Exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports).
+
+Comment on dimension cells the same way as on other grids. See [Comments and collaboration](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration).
+
+## When to add a dimension
+
+Add a dimension when a breakdown changes decisions or reporting. If nobody reviews the detail, the extra rows only make the model heavier. In that case, keep the variable undimensioned.
+
+Dimensions are shared categories, such as `Region`, `Product`, or `Department`, that you use to break one metric into business slices. They belong to the whole workspace, and you manage them from **Library** → **Dimensions**.
+
+<Frame caption="Headcount broken down by a Department dimension">
+  <img
+    src="/images/start-here/dimensions.png"
+    alt="Headcount Planning Q3 model in a Private space. Beginning Headcount and Net Headcount Change are each broken down into Finance, Sales, Operations, Marketing, HR, and Engineering rows, with monthly values from Jan'26, while New Hires and Turnover Rate stay as single rows."
+  />
+</Frame>
+
+## In this section
+
+<Columns cols={2}>
+  <Card title="Create and edit dimensions" icon="circle-plus" href="/concepts/data-and-structure/dimensions/create-and-edit-dimensions">
+    Create a dimension from the Library, a model, or Transactions.
+  </Card>
+  <Card title="Dimension values" icon="list" href="/concepts/data-and-structure/dimensions/dimension-values">
+    Add, rename, reorder, and delete the values in a dimension.
+  </Card>
+  <Card title="Using dimensions with variables" icon="link" href="/concepts/data-and-structure/dimensions/using-dimensions-with-variables">
+    Link a dimension to a model and break a variable down by it.
+  </Card>
+  <Card title="Dimension operations" icon="settings" href="/concepts/data-and-structure/dimensions/dimension-operations">
+    Add variable, dimension, and property columns, and save dimension views.
+  </Card>
+  <Card title="Dimension best practices" icon="badge-check" href="/concepts/data-and-structure/dimensions/dimension-best-practices">
+    Keep dimensions clear and reusable over time.
+  </Card>
+</Columns>
+
+## Related pages
+
+- [Comments and collaboration](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration)
+- [Glossary](/concepts/core-concepts/glossary)

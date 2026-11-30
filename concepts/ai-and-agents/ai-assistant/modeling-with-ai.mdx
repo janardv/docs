@@ -27,13 +27,13 @@ Use Agent mode to make changes, or Ask mode to explore without changes. For larg
 
 ## Build a new model
 
-Describe the business question, the time range, and the main drivers. For example, `Create a SaaS revenue model for FY27, monthly, driven by new customers, churn rate, and ARPA` gives the assistant all three. See [What is a model](/concepts/modeling/models/what-is-a-model) for how models are structured.
+Describe the business question, the time range, and the main drivers. For example, `Create a SaaS revenue model for FY27, monthly, driven by new customers, churn rate, and ARPA` gives the assistant all three. See [What is a model](/concepts/modeling/models/overview) for how models are structured.
 
 ## Add variables and formulas
 
 Tell the assistant what the variable represents and how it should calculate, such as `Add Gross margin as Revenue minus COGS, and Gross margin % as Gross margin divided by Revenue`. You can also ask it to `Break down Bookings by the Region dimension`.
 
-The assistant uses actual formula and planned formula logic relative to the model's [Last actual date](/concepts/data-and-structure/time/last-actual-date). A prompt like `Make Marketing spend 12% of Revenue in the planned formula, and keep actuals from the GL` changes only the planned side. Ask the assistant to explain which side of the cutoff it changed. For formula syntax, see [Formula basics](/concepts/modeling/formulas/formula-basics).
+The assistant uses actual formula and planned formula logic relative to the model's [Last actual date](/concepts/data-and-structure/time/last-actual-date). A prompt like `Make Marketing spend 12% of Revenue in the planned formula, and keep actuals from the GL` changes only the planned side. Ask the assistant to explain which side of the cutoff it changed. For formula syntax, see [Formula basics](/concepts/modeling/formulas/overview).
 
 ## Understand an existing model
 

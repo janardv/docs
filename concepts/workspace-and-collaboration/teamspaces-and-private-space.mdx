@@ -1,23 +1,24 @@
 ---
 title: Teamspaces and private space
-description: Organize your workspace with Spaces, shared teamspaces, and a Private Space.
+description: Organize work in Spaces—your Private Space and shared teamspaces—with members, join rules, and security settings.
 icon: folders
 sidebarTitle: Spaces
 ---
 
-As your workspace grows, structure becomes critical. In the product sidebar, organization lives under **Spaces**. Shared team areas are created as teamspaces. Every user also has a **Private Space** for personal work that is not shared with others.
+As your workspace grows, structure becomes critical. In the sidebar, organization lives under **Spaces**. Every person has a **Private space** for personal work. Shared team areas are **teamspaces** you create, join, and manage.
 
 ## Product terminology
 
 | Term | Where you see it | Meaning |
 | :--- | :--- | :--- |
-| **Spaces** | Sidebar | Collection of private and shared spaces |
-| **Teamspace** | Create dialog (**Create New Teamspace**), settings | Shared team area for models, boards, and Transactions |
-| **Private Space** | Sidebar / personal space | Personal work area that is not shared |
+| **Spaces** | Sidebar section | Your Private space plus the teamspaces you belong to |
+| **Private space** | First item under Spaces | Personal area that is not a shared teamspace |
+| **Teamspace** | Named rows under Spaces (for example Finance Strategies) | Shared area for models, boards, Transactions, and folders |
+| **Browse more spaces** | Under the Spaces list | Find and join open teamspaces you are not in yet |
 
-This page uses those product labels. Older docs often said “Teamspaces” as the umbrella term.
+Older docs often said “Teamspaces” as the umbrella term. In the product, **Spaces** is the sidebar label.
 
-## Accessing Spaces
+## Access Spaces
 
 <Frame caption="Spaces in the sidebar">
   <img
@@ -26,79 +27,148 @@ This page uses those product labels. Older docs often said “Teamspaces” as t
   />
 </Frame>
 
-You can open Spaces from:
+1. Open the sidebar on the **Home** tab.
+2. Scroll to **Spaces**.
+3. Expand a space to see its models, boards, Transactions, and folders.
+4. Use **Browse more spaces** to find open teamspaces you can join.
 
-- the left navigation under **Spaces**
-- related workspace / space switchers in the profile menu
+Private space stays at the top of the list. Teamspaces can be reordered.
 
 ## Why Spaces matter
 
 Spaces help you:
 
 - separate planning areas (for example Finance, RevOps, Sales)
-- control access to sensitive models
-- avoid clutter and duplicate work
-- create a clear ownership structure
+- control who can join a shared area
+- keep drafts in Private space until they are ready to share
+- move or copy finished work into the right teamspace
 
-Typical shared teamspace setup:
+## Private space
 
-- **Finance** — budgeting, forecasting, actuals
-- **Revenue / GTM** — pipeline and growth models
-- **Executive** — dashboards and reporting
-- **Scenario planning** — what-if work
+Use **Private space** for drafts and personal working copies.
+
+- You do not create or delete Private space. It exists for your account in the workspace.
+- Private space has no teamspace **⋮** menu (no members, leave, or delete).
+- Move or copy resources into a teamspace when others need them. Cross-space moves need **Full Access** on the item.
 
 ## Creating a teamspace
 
-1. Click **+** next to **Spaces**.
+1. Click **+** next to **Spaces** (or create from Admin → **Teamspace** when you manage teamspaces there).
 2. Enter a **name** and optional **description**.
-3. Choose **Permission**:
-   - **Open** — anyone can join without an invitation
-   - **Closed** — people can see the teamspace and request to join; joining needs approval
-4. Create the teamspace.
+3. Choose **Join permission**:
+   - **Open** — people can join without an invitation
+   - **Closed** — joining needs approval; the space is not listed the same way in browse-to-join
+4. Optionally set a color or icon, then create the teamspace.
 
-You can also create folders inside a teamspace to organize content further.
+You can add folders inside a teamspace to organize content further.
 
-## Managing a teamspace
+## Teamspace more menu
 
-Open **Manage your Teamspace settings** from workspace settings (**Admin** → **Teamspace**), or open a teamspace and use the more options menu to reach settings.
+On a teamspace row in the sidebar, open **⋮** for space-level actions. Private space does not show this menu.
 
-<Frame caption="Manage teamspace settings">
+<Frame caption="Teamspace more menu">
   <img
-    src="/images/start-here/workspace-spaces-1.png"
-    alt="Manage your Teamspace settings with Create Teamspace, owners, and join permissions"
+    src="/images/start-here/workspace-spaces-menu.png"
+    alt="Teamspace more menu with Teamspace settings, Add members, Rename, Leave Teamspace, and Delete"
   />
 </Frame>
 
-Settings commonly include:
+| Action | What it does |
+| :--- | :--- |
+| **Teamspace settings** | Opens settings on the **General** tab |
+| **Add members** | Opens settings on the **Members** tab |
+| **Rename** | Renames the teamspace inline (when your role allows) |
+| **Leave Teamspace** | Removes the teamspace from your sidebar. Disabled when you are the only owner or leaving is blocked |
+| **Delete** | Permanently deletes the teamspace and its content for everyone (when your role allows) |
 
-- **General** — name, description, join permission
-- **Members** — add people and assign Owner / Member roles
-- **Security** — who can invite members, change settings, or delete the teamspace
+## Teamspace settings
 
-### Roles and access levels inside a teamspace
+Open **Teamspace settings** from the teamspace **⋮** menu. The dialog has three tabs: **General**, **Members**, and **Security**.
 
-Teamspace roles typically include **Owner** and **Member**. Item-level access on models, boards, and other resources still uses **View**, **Edit**, **Full Access**, and **No Access**. See [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions).
+### General
 
-### Leaving or deleting
+<Frame caption="Teamspace General settings">
+  <img
+    src="/images/start-here/workspace-spaces-general.png"
+    alt="Finance Strategies teamspace settings General tab with description, join permission, default access, Leave, and Delete"
+  />
+</Frame>
 
-- **Leave** removes the teamspace from your sidebar.
-- **Delete** permanently removes the teamspace and its content.
+| Setting | What it controls |
+| :--- | :--- |
+| **Description** | Optional summary of the teamspace |
+| **Join permission** | **Open** or **Closed** join behavior |
+| **Teamspace Owner** default access | Default item access for owners on resources in the space (often Full Access) |
+| **Teamspace Members** default access | Default item access for members on resources in the space |
+| **Leave** | Leaves the teamspace and removes it from your sidebar |
+| **Delete** | Deletes the teamspace and all its content for everyone |
 
-You cannot leave a teamspace if you are the only member. Add another member first so ownership can be reassigned if needed.
+Default access levels shape what new resources tend to grant. Item-level sharing can still override access on a specific model, board, or Transactions dataset. See [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions).
 
-## Private Space
+### Members
 
-Use your **Private Space** for drafts and personal working copies. Move work into a shared teamspace when others need access.
+<Frame caption="Teamspace Members">
+  <img
+    src="/images/start-here/workspace-spaces-members.png"
+    alt="Teamspace Members tab with add emails field and Teamspace Owner role on the current member"
+  />
+</Frame>
+
+1. Open **Members**.
+2. Enter one or more emails to add people (and groups when available).
+3. Set each person’s role:
+   - **Teamspace Owner** — administers the teamspace (maps to the owner/admin role in product)
+   - **Member** — collaborates inside the teamspace under the security rules you set
+4. Change roles or remove members when your permissions allow.
+
+### Security
+
+<Frame caption="Teamspace Security">
+  <img
+    src="/images/start-here/workspace-spaces-security.png"
+    alt="Teamspace Security tab with Manage members, Teamspace settings, and Delete Access controls"
+  />
+</Frame>
+
+| Setting | What it controls |
+| :--- | :--- |
+| **Manage members** | Who can invite and manage members |
+| **Teamspace settings** | Who can change teamspace settings and attributes |
+| **Delete Access** | Who can delete the teamspace |
+
+Each control is typically limited to **Teamspace owner** or broadened to members, depending on how tightly you want the space governed.
+
+## Browse and join more spaces
+
+1. Select **Browse more spaces** under the Spaces list.
+2. Search for an open teamspace you are not in.
+3. Join when the space allows it.
+
+Closed teamspaces do not appear the same way in browse-to-join. Ask an owner to add you from **Members**.
+
+## Moving work between Spaces
+
+Use **Copy to** or **Move to** from a resource’s header **⋮** menu, or drag in the sidebar when you have permission.
+
+- Moving across Spaces usually requires **Full Access** on the item.
+- After a move, recheck who can open the item in the destination teamspace.
+- Keep drafts in Private space until the structure is ready to share.
+
+For model, board, Transactions, and dimension header actions, see those module overview pages.
 
 ## Best practices
 
 - Organize by function, not temporary projects
-- Keep sensitive models in restricted teamspaces
+- Keep sensitive models in closed or tightly governed teamspaces
 - Use folders for structured workflows
 - Avoid frequent restructuring so people keep a single source of truth
+- Leave or delete only after you confirm ownership and dependents
 
 ## Related pages
 
 - [Workspaces](/concepts/workspace-and-collaboration/workspaces)
+- [Workspace access and visibility](/concepts/workspace-and-collaboration/workspace-access-and-visibility)
 - [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions)
 - [Roles and access](/concepts/settings-and-administration/roles-and-access)
+- [Model header actions](/concepts/modeling/models/overview#model-header-actions)
+- [Sidebar and search](/concepts/resources/sidebar-and-search)

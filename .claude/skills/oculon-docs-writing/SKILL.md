@@ -19,7 +19,7 @@ Readers are finance and planning people building models. They want to understand
 
 ## Page structure
 
-Frontmatter — every concepts page has `title`, `description`, and `icon`. Add `sidebarTitle` when the title is long or repeats the module name (e.g. title "Dimension values", sidebarTitle "Values").
+Frontmatter — every concepts page has `title` and `description`. Pages inside a sidebar group (for example the pages under **Time** or **Dimensions**) also have an `icon`; top-level pages and group headers have none, so icons line up in one column. Add `sidebarTitle` when the title is long or repeats the module name (e.g. title "Dimension values", sidebarTitle "Values").
 
 ```mdx
 ---
@@ -32,7 +32,7 @@ sidebarTitle: Values
 
 - `title`: sentence case, names the concept (not "How to…" unless it's a task page).
 - `description`: one sentence, starts with a verb ("Understand…", "Learn how…", "Create…"), says what the reader gets.
-- `icon`: a current **Lucide** icon name (the site sets `"icons": {"library": "lucide"}`), consistent with siblings. Every nav page needs one, and so does every `<Card>`. Mintlify renders an unknown name as a blank space, and Lucide has renamed many older names — use `circle-question-mark` not `circle-help`, `triangle-alert` (Mintlify's set doesn't have the newer `triangle-exclamation-point`), `settings` not `gear`, `clock-fading` not `history` (newer names such as `rotate-ccw-clock` may render blank in Mintlify's bundled icon set). Font Awesome names such as `cube` or `sitemap` don't work either. Check names at lucide.dev/icons, or run `python3 .claude/skills/oculon-docs-writing/scripts/check_icons.py`.
+- `icon`: a current **Lucide** icon name (the site sets `"icons": {"library": "lucide"}`), consistent with siblings. Pages inside a sidebar group need one, and so does every `<Card>`; top-level pages don't get one. Mintlify renders an unknown name as a blank space, and Lucide has renamed many older names — use `circle-question-mark` not `circle-help`, `triangle-alert` (Mintlify's set doesn't have the newer `triangle-exclamation-point`), `settings` not `gear`, `clock-fading` not `history` (newer names such as `rotate-ccw-clock` may render blank in Mintlify's bundled icon set). Font Awesome names such as `cube` or `sitemap` don't work either. Check names at lucide.dev/icons, or run `python3 .claude/skills/oculon-docs-writing/scripts/check_icons.py`.
 
 Body pattern used across `concepts/`:
 
@@ -67,6 +67,7 @@ For any other product term, match `concepts/core-concepts/glossary.mdx`. If a te
 - **One idea per sentence.** Split sentences joined by "and" or "which" when each half is its own point.
 - **Sentence case headings.** "Keep values stable", not "Keep Values Stable".
 - **Bold UI elements** the reader clicks or reads on screen: Click **Settings**, open the **Dimensions** tab.
+- **No bare angle brackets in prose.** MDX treats `<group name>` as a tag and the whole page fails with "A parsing error occurred". Put placeholders in code (`` `<group name>` ``) or reword.
 - **Code formatting** for file names, commands, paths, formula syntax, and literal values: `Region`, `this month`, `docs.json`.
 - **Explain, don't sell.** Avoid "powerful", "seamless", "easily". State what happens.
 - Prefer concrete examples (a `Region` dimension with `EMEA` and `APAC`) over abstract descriptions.
@@ -91,11 +92,14 @@ Bad alt: `"screenshot"`, `"Dimensions"`. Only reference images that exist under 
 Product screenshots sit on a branded background. Build them with `scripts/frame_screenshot.py`, never by hand:
 
 - Pin the app window to **one** corner of the 5226 × 3252 canvas (top-left, top-right, bottom-left, or bottom-right), with 236 px of background on the side and 288 px on the top or bottom. Only one window corner may show. If two corners show, the zoom is too low.
-- Zoom to the focus area: the highlighted region, open menu, or popup the page is about. Pass it with `--focus X0 Y0 X1 Y1` in source pixels. The script fits it with a 150 px margin, up to 2.0×, and picks the nearest corner. Override with `--corner` if needed.
+- Zoom to the focus area: the highlighted region, open menu, or popup the page is about. Pass it with `--focus X0 Y0 X1 Y1` in **original** source pixels. The script fits it with a 150 px margin, up to 2.0×, and picks the nearest corner. Override with `--corner` if needed.
 - Menus and popups must never be clipped. Leave out unrelated rows at the bottom.
 - Rotate backgrounds `bg - 1` … `bg -5` in order across a series (`--index N`) and log which background each image used.
-- Raw captures live in `images/Start here /` in the user's checkout; save outputs to `images/start-here/<kebab-name>.png`. Some captures have a dark strip along the top. Crop it before framing.
-- Check every output visually before you place it.
+- Raw captures live in `images/Start here /` in the user's checkout; save outputs to `images/start-here/<kebab-name>.png`.
+- **Source prep (built into the script — do not skip):**
+  1. **Crop the dark/black top chrome strip** when a capture includes that bar. The framed window must not show a black top edge on the app UI (the desert/bg may touch the rounded edge — that is fine).
+  2. **Round the window corners** on the app screenshot itself (not the branded background). Square-cornered captures get a supersampled rounded-rect alpha mask after scale (~32 px on the canvas). Sources that already have transparent corners are left alone.
+- After framing, open a close crop of the **visible window corner**: no black top bar on the UI, smooth rounded radius matching siblings (comments, boards, `workspace-spaces-2`). Jagged square corners or a black chrome strip means re-run the script — do not ship the image.
 
 Other components in use: `<Note>` for important caveats (sparingly), `<Columns>` + `<Card>` for overview navigation. Don't introduce new component types without a reason.
 
@@ -110,7 +114,7 @@ Other components in use: `<Note>` for important caveats (sparingly), `<Columns>`
 
 Quick self-check on the page you wrote:
 
-- Frontmatter has title, description, icon (and sidebarTitle if needed)
+- Frontmatter has title and description, plus an icon only if the page sits inside a sidebar group (and sidebarTitle if needed)
 - Terms match the table above; no "Databases", "actuals cutoff", "daily", "weekly"
 - Headings are sentence case; UI elements bold; literals in code
 - Every image has a `<Frame>`, caption, and descriptive alt

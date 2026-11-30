@@ -9,7 +9,7 @@ Information in Oculon moves from source data and assumptions into models. From t
 
 ## 1. Data enters through Transactions
 
-Source records arrive in [Transactions](/concepts/data-and-structure/transactions) in one of three ways:
+Source records arrive in [Transactions](/concepts/data-and-structure/transactions/overview) in one of three ways:
 
 - **Integrations** connect to systems such as Xero, QuickBooks, HubSpot, or Google Sheets. A query decides which records come in, and a refresh schedule keeps them current.
 - **File uploads** import a CSV or Excel file.
@@ -19,27 +19,27 @@ Transactions keep the records in their original detail. They don't calculate pla
 
 ## 2. Models use Transactions as actuals
 
-You link Transactions to a [model](/concepts/modeling/models). A variable's **actual formula** can then read from those records. For example, `Revenue` can sum invoice amounts for each month.
+You link Transactions to a [model](/concepts/modeling/models/overview). A variable's **actual formula** can then read from those records. For example, `Revenue` can sum invoice amounts for each month.
 
-[Dimensions](/concepts/data-and-structure/dimensions) break that data down by category, such as `Region` or `Product`. Dimensions are shared across the workspace, so every linked model uses the same categories.
+[Dimensions](/concepts/data-and-structure/dimensions/overview) break that data down by category, such as `Region` or `Product`. Dimensions are shared across the workspace, so every linked model uses the same categories.
 
 ## 3. Assumptions and drivers fill the plan
 
 After the [Last actual date](/concepts/data-and-structure/time/last-actual-date), variables switch to their **planned formula**. Planned formulas usually combine drivers and assumptions. For example, `Units Sold × Price per Unit`.
 
-[Formulas](/concepts/modeling/formulas) can reference other variables, other linked models, and [relative time](/concepts/data-and-structure/time/relative-time) such as `Previous month`. When new actuals arrive, you move the Last actual date forward. Those periods then use actual data.
+[Formulas](/concepts/modeling/formulas/overview) can reference other variables, other linked models, and [relative time](/concepts/data-and-structure/time/relative-time) such as `Previous month`. When new actuals arrive, you move the Last actual date forward. Those periods then use actual data.
 
 ## 4. Scenarios branch the plan
 
-[Scenarios](/concepts/modeling/scenarios) let you change assumptions without changing **Default Scenario**. A scenario inherits values until you override them. You can then compare it with the baseline and merge the changes you accept.
+[Scenarios](/concepts/modeling/scenarios/overview) let you change assumptions without changing **Default Scenario**. A scenario inherits values until you override them. You can then compare it with the baseline and merge the changes you accept.
 
 ## 5. Views and Compare focus the results
 
-A [view](/concepts/analysis-and-reporting/views) saves a slice of a model or Transactions. Model views store a date range, filters, sorting, and rollups. Transactions views store filters, sorting, and grouping. [Compare](/concepts/analysis-and-reporting/compare) puts scenarios or time periods side by side and shows the variance.
+A [view](/concepts/analysis-and-reporting/views/overview) saves a slice of a model or Transactions. Model views store a date range, filters, sorting, and rollups. Transactions views store filters, sorting, and grouping. [Compare](/concepts/analysis-and-reporting/compare/overview) puts scenarios or time periods side by side and shows the variance.
 
 ## 6. Boards present the results
 
-[Boards](/concepts/analysis-and-reporting/boards) combine charts, tables, and KPI blocks from your models. Boards read live data, so they update when the model or its Transactions change.
+[Boards](/concepts/analysis-and-reporting/boards/overview) combine charts, tables, and KPI blocks from your models. Boards read live data, so they update when the model or its Transactions change.
 
 ## Other paths
 
@@ -58,5 +58,5 @@ The [AI assistant](/concepts/ai-and-agents/ai-overview) isn't a step in this flo
 
 - [How Oculon is organized](/concepts/core-concepts/how-oculon-is-organized)
 - [Core concepts overview](/concepts/core-concepts/core-concepts-overview)
-- [Transactions](/concepts/data-and-structure/transactions)
-- [Models](/concepts/modeling/models)
+- [Transactions](/concepts/data-and-structure/transactions/overview)
+- [Models](/concepts/modeling/models/overview)

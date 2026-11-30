@@ -1,40 +1,151 @@
 ---
 title: Publishing
-description: Share a live external view of Oculon content when publishing is available in your workspace.
+description: Create and manage a live web link so people outside the planning surface can view Oculon content.
 icon: external-link
 ---
 
-Publishing creates a controlled external way for people to return to a live result without working inside the full planning surface every day.
+Publishing turns a model, board, Transactions dataset, or dimension into a live web page. Anyone with the link can open that page without working inside the full planning workspace every day.
 
-<Frame caption="Publish settings">
+Publishing is available only when the publishing product feature is enabled for your workspace. If you do not see a **Publish** tab under **Share**, the feature is not available in your environment. Publishing a resource requires **Full Access** on that item.
+
+## Publish vs share vs export
+
+| Option | What the recipient gets |
+| :--- | :--- |
+| **Share** (item permissions) | Access inside Oculon at View, Edit, or Full Access |
+| **Publish** | A live external link anyone with the URL can open |
+| **Export** | A fixed file or print view for offline handoff |
+
+Prefer publishing when the audience needs current data and repeat access. Prefer [exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports) when they need a snapshot that should not change after send. Prefer item sharing when they need to work inside Oculon.
+
+## Open Publish
+
+1. Open the model, board, Transactions dataset, or dimension you want to publish.
+2. Confirm the active **scenario**, **filters**, **views**, and **time range**. The published page reflects the surface and included views when you publish or sync.
+3. Select **Share** in the page header, then open the **Publish** tab.
+
+On models, you can also open it from the header **⋮** menu → **Publish**. See each module’s header actions section for details.
+
+## Create a published link
+
+The first time you publish, the Publish tab shows the create flow.
+
+<Frame caption="Creating a published link">
   <img
-    src="/images/start-here/workspace-publish.png"
-    alt="Publish dialog with public link, password, expiration, and appearance settings"
+    src="/images/start-here/workspace-publish-create.png"
+    alt="Q4 Revenue Planning Model with the Publish dialog open. A preview of the page has a Preview button, a Checking publication content status, the note Publish your doc to web and anyone with the link can see this page, and a Create link button."
   />
 </Frame>
 
-## Availability
+### Preview before you publish
 
-Publishing is available only when publishing features are enabled for your workspace. If you do not see publish controls in Share, the feature is not available in your environment.
+1. Review the in-dialog preview of how the page will look for visitors.
+2. Open **Preview** when you need a full browser check before you go live.
+3. Fix scenario, filter, or content issues in the source if the preview is wrong.
 
-## When to publish
+### Included content
 
-Publish when the recipient needs:
+Use **Included content** to see which sources and saved views are part of the published page. Expand the row when you need to confirm what the link exposes.
 
-- a live surface they can return to
-- a controlled shared view of the current result
-- less day-to-day work inside the full model
+### Publish
 
-Prefer publishing over exports when the audience needs current data and repeat access.
+1. Read the note that anyone with the link can view the published page (and included saved views when those apply).
+2. Select **Create link**. While Oculon checks the content, the dialog shows **Checking publication content**.
+3. Oculon creates the public URL and switches the tab to the published state.
 
-## Protect context
+## Manage a published link
 
-A published result can still lose meaning without framing. Confirm the active scenario, filters, and time range before you share the link.
+After a link exists, the Publish tab shows the live URL and management controls.
 
-Publishing does not replace item permissions inside the workspace. Recheck source access and sensitive content before you publish.
+<Frame caption="Manage a published link">
+  <img
+    src="/images/start-here/workspace-publish.png"
+    alt="Publish dialog with a live link, Rotate and Copy link buttons, an Up to date at last check status with Sync now, settings for Password (None), Expiration (Never), Appearance (System default), Search engine indexing (Disabled), and Advanced settings, a view count of 0 in the last 30 days, and Unpublish"
+  />
+</Frame>
+
+### Open the link
+
+Select the open icon next to the URL to open the published page in a new tab.
+
+### Copy link
+
+Select **Copy link** to put the public URL on the clipboard.
+
+### Rotate the link
+
+Select **Rotate** when the current URL should no longer work.
+
+1. Confirm the rotate action.
+2. Oculon issues a new URL. The previous URL stops working.
+3. Copy the new link and send it to people who still need access.
+
+### Sync published content
+
+The sync row shows whether the published page matched the source at the last check.
+
+| Status | What to do |
+| :--- | :--- |
+| **Up to date at last check** | Optional: select **Sync now** after source changes when you want an immediate refresh |
+| Sync failed / retry states | Select **Sync now** or **Retry sync**. Until sync succeeds, the last authorized published version remains visible |
+
+Saved changes can also update automatically depending on the publication. After sync, open the link once and confirm values.
+
+## Link settings
+
+Each settings row opens its own controls. Current values appear on the right.
+
+### Password
+
+1. Open **Password**.
+2. Set a password when the link should not be open to anyone who has the URL alone.
+3. Share the password through a separate channel from the link.
+4. Clear or change the password when access should widen or credentials may have leaked.
+
+### Expiration
+
+1. Open **Expiration**.
+2. Choose **Never** or a fixed window from the available options.
+3. Extend or clear expiration before access should continue past the date.
+
+### Appearance
+
+Use appearance controls (including theme options such as system default, light, or dark) so the published page matches how you want visitors to see it. Preview the link after changes.
+
+### Search engine indexing
+
+Leave **Search engine indexing** off for internal or sensitive planning content. Enable it only when the page is intentionally public and discoverable.
+
+### Advanced settings
+
+Open **Advanced settings** for additional publish controls beyond the rows above. Change only what the audience needs, then open the published link to confirm.
+
+## View activity
+
+The dialog shows how many people **Viewed this link in last 30 days**. Use it as a lightweight check that the link is being used.
+
+## Unpublish
+
+1. Select **Unpublish**.
+2. Confirm when prompted.
+3. The URL stops serving the page.
+4. To share again later, open **Share** → **Publish** and publish a new link, then reconfigure settings.
+
+## Before you send the link
+
+1. Preview the page as an external viewer.
+2. Confirm scenario, filters, views, and time range.
+3. Confirm Included content does not expose extra sources.
+4. Set password and expiration when sensitivity requires them.
+5. Keep search engine indexing off unless the page is meant to be public.
+
+Publishing does not replace item permissions inside the workspace.
 
 ## Related pages
 
 - [Exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports)
 - [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions)
+- [Model header actions](/concepts/modeling/models/overview#model-header-actions)
+- [Board header actions](/concepts/analysis-and-reporting/boards/overview#board-header-actions)
 - [Sharing boards](/concepts/analysis-and-reporting/boards/sharing-boards)
+- [Sharing views](/concepts/analysis-and-reporting/views/sharing-views)
