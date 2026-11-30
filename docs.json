@@ -640,6 +640,10 @@
     {
       "source": "/concepts/ai-and-agents/custom-agents/agent-best-practices",
       "destination": "/concepts/ai-and-agents/custom-agents"
+    },
+    {
+      "source": "/concepts/ai-and-agents/ai-assistant",
+      "destination": "/concepts/ai-and-agents/ai-overview"
     }
   ],
   "navigation": {
@@ -848,7 +852,6 @@
               {
                 "group": "AI assistant",
                 "pages": [
-                  "concepts/ai-and-agents/ai-assistant",
                   "concepts/ai-and-agents/ai-assistant/chat-basics",
                   "concepts/ai-and-agents/ai-assistant/what-the-assistant-can-do",
                   "concepts/ai-and-agents/ai-assistant/plan-mode",
