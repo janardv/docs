@@ -7,9 +7,12 @@ sidebarTitle: Overrides
 
 An override is a value or logic change that exists only inside the active scenario. Overrides are what let a branch behave differently without rebuilding the whole model.
 
-<Note>
-Screenshot pending for this workflow in the current product UI.
-</Note>
+<Frame caption="Overridden cells in a scenario">
+  <img
+    src="/images/start-here/scenario-override.png"
+    alt="Q4 Revenue Planning Model in the High Growth scenario. Opening ARR shows overridden values of 6000000 for Nov'26 and Dec'26 with a dashed underline. The Nov'26 Monthly Churn Rate % cell is selected, with a revert button and a Revert to original tooltip."
+  />
+</Frame>
 
 ## What an override does
 
@@ -37,6 +40,8 @@ If a scenario becomes a patchwork of unrelated overrides, it is usually time to 
 
 The current feature model assumes users should be able to understand whether a value is inherited or overridden.
 
+In the grid, an overridden cell shows a dashed underline under its value, so you can spot local changes while you scan.
+
 That matters because:
 
 - inherited values continue to follow `Default Scenario` until you override them
@@ -45,7 +50,7 @@ That matters because:
 
 ## Reset override
 
-Reset or revert the override (for example **Revert to original** on an overridden cell) to remove the scenario-local change and return the value to inherited behavior.
+To reset an override, select the overridden cell and click the revert button next to it (**Revert to original**). This removes the scenario-local change and returns the value to inherited behavior.
 
 After a reset:
 

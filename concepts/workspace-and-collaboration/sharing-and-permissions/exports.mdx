@@ -1,38 +1,95 @@
 ---
 title: Exports
-description: Export Oculon results for offline review when exports are available in your workspace.
+description: Export Oculon results as Excel, CSV, JSON, PDF, or a browser print view for offline handoff.
 icon: download
 ---
 
-Exports are useful when people need a fixed snapshot or offline handoff rather than live access inside Oculon.
+Exports create a fixed handoff of what you are looking at now. Use them when people need an offline file or printout rather than live access inside Oculon or a [published link](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing).
 
-<Frame caption="Export formats">
+Exports are available only when the exports product feature is enabled for your workspace. If you do not see an **Export** tab under **Share**, the feature is not available in your environment. People with View, Edit, or Full Access can export when the feature is on.
+
+## Export vs publish vs share
+
+| Option | What the recipient gets |
+| :--- | :--- |
+| **Export** | A snapshot file or print view that does not update when the source changes |
+| **Publish** | A live web link that can stay current when you sync |
+| **Share** | Access to work inside Oculon |
+
+Export when the handoff should stay fixed after send. Publish or share when the recipient needs current data or in-product work.
+
+## Open Export
+
+1. Open the model, board, Transactions dataset, or dimension you want to export.
+2. Confirm the active **scenario**, **filters**, **sorts**, and **time range**. The export reflects the surface as it appears when you run it.
+3. Select **Share** in the page header, then open the **Export** tab.
+
+On models, you can also open it from the header **⋮** menu → **Export**.
+
+<Frame caption="Export formats for a model">
   <img
     src="/images/start-here/workspace-exports.png"
-    alt="Export dialog with Excel, CSV, JSON snapshot, and browser print view"
+    alt="Q4 Revenue Planning Model with the Export dialog open, listing Excel (.xlsx), CSV, JSON snapshot, and Browser print view"
   />
 </Frame>
 
-## Availability
+## Choose a format
 
-Exports are available only when export features are enabled for your workspace. If you do not see export controls in Share, the feature is not available in your environment.
+Each row opens that format’s export flow. Formats depend on the surface.
 
-## When to export
+| Format | Models, Transactions, dimensions | Boards |
+| :--- | :--- | :--- |
+| **Excel (.xlsx)** | Yes | No |
+| **CSV** | Yes | No |
+| **PDF document** | No | Yes |
+| **JSON snapshot** | Yes | Yes |
+| **Browser print view** | Yes | Yes |
 
-Export when the recipient needs:
+### Excel (.xlsx)
 
-- a fixed snapshot for offline analysis
-- a board or table pack for a one-time review
-- an audit or approval handoff that should not change after send
+1. Select **Excel (.xlsx)**.
+2. Confirm any format options shown.
+3. Download the `.xlsx` file and check values before you send it.
 
-Prefer a live board, view, or published link when the recipient needs current data and repeat access.
+### CSV
+
+1. Select **CSV**.
+2. Confirm any options shown.
+3. Download the `.csv` file and confirm delimiters and values.
+
+CSV is a flat table. Prefer Excel or JSON when recipients need richer structure.
+
+### PDF document (boards)
+
+1. On a board, select **PDF document**.
+2. Confirm preview options such as paper size or orientation when shown.
+3. Download the PDF and review layout before you send it.
+
+### JSON snapshot
+
+1. Select **JSON snapshot**.
+2. Download the JSON file.
+3. Hand it off only to people or systems that expect structured data.
+
+### Browser print view
+
+1. Select **Browser print view**.
+2. Oculon opens a print-oriented page in the browser.
+3. Use the browser **Print** dialog to print or save as PDF.
+4. Review page breaks and visible rows before you archive the output.
+
+## After you export
+
+1. Confirm the file matches the scenario, filters, and time range you meant to share.
+2. Add enough framing in the message or filename so the recipient knows what the snapshot represents.
+3. Run Export again from the current surface when the plan has moved on—do not reuse a stale file as current truth.
 
 ## Protect context when data leaves Oculon
 
-An exported number can lose the context that made it meaningful. Include enough framing for:
+Include enough framing for:
 
 - the active scenario
-- current filters
+- current filters and grouping
 - the time range or reporting period
 - whether the result came from a board, view, or model
 
@@ -40,7 +97,7 @@ An exported number can lose the context that made it meaningful. Include enough 
 
 Before you send an export, confirm:
 
-- the recipient really needs it outside the workspace
+- the recipient really needs the data outside the workspace
 - the surface does not expose more detail than intended
 - the exported result still matches the scenario and time context you mean to share
 
@@ -48,3 +105,6 @@ Before you send an export, confirm:
 
 - [Publishing](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing)
 - [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions)
+- [Model header actions](/concepts/modeling/models/overview#model-header-actions)
+- [Board header actions](/concepts/analysis-and-reporting/boards/overview#board-header-actions)
+- [Sharing boards](/concepts/analysis-and-reporting/boards/sharing-boards)

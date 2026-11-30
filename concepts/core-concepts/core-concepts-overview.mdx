@@ -12,7 +12,7 @@ A model is where your planning logic lives. It contains variables laid out acros
 
 **Why it matters:** the model is the single source for a number. Views, comparisons, and boards all read from it, so a change made once flows through to every report.
 
-[Models →](/concepts/modeling/models)
+[Models →](/concepts/modeling/models/overview)
 
 ## Variable
 
@@ -20,7 +20,7 @@ A variable is one line in a model, such as `Revenue`, `Units Sold`, or `Headcoun
 
 **Why it matters:** you define a metric once and reuse it everywhere. You don't rebuild the same calculation in each report.
 
-[Variables →](/concepts/data-and-structure/variables)
+[Variables →](/concepts/data-and-structure/variables/overview)
 
 ## Formula
 
@@ -28,7 +28,7 @@ A formula tells a variable how to calculate. It can reference other variables, T
 
 **Why it matters:** formulas turn assumptions and source data into results. Splitting actual and planned logic lets one variable show real history and a forecast without manual switching.
 
-[Formulas →](/concepts/modeling/formulas)
+[Formulas →](/concepts/modeling/formulas/overview)
 
 ## Time
 
@@ -36,7 +36,7 @@ Every model has a time setup. The setup has a granularity (`monthly`, `quarterly
 
 **Why it matters:** time settings decide which logic applies in each period. They also decide how monthly values roll up into quarters and years.
 
-[Time →](/concepts/data-and-structure/time)
+[Time →](/concepts/data-and-structure/time/overview)
 
 ## Dimension
 
@@ -44,7 +44,7 @@ A dimension is a shared category, such as `Region`, `Product`, or `Department`, 
 
 **Why it matters:** one variable can be broken down by category, so you don't need a separate variable for each region or product.
 
-[Dimensions →](/concepts/data-and-structure/dimensions)
+[Dimensions →](/concepts/data-and-structure/dimensions/overview)
 
 ## Transactions
 
@@ -52,7 +52,7 @@ Transactions hold your source records, such as ledger entries, invoices, or CRM 
 
 **Why it matters:** Transactions give models a reliable source for actuals. When the source data refreshes, linked models pick up the new values.
 
-[Transactions →](/concepts/data-and-structure/transactions)
+[Transactions →](/concepts/data-and-structure/transactions/overview)
 
 ## Scenario
 
@@ -60,7 +60,7 @@ A scenario is a branch of your planning data. Every workspace starts with **Defa
 
 **Why it matters:** you can test a hiring plan or a pricing change without touching the baseline. You can then compare the results before you merge anything.
 
-[Scenarios →](/concepts/modeling/scenarios)
+[Scenarios →](/concepts/modeling/scenarios/overview)
 
 ## View and Compare
 
@@ -68,7 +68,7 @@ A view is a saved way of looking at a model or Transactions. A model view stores
 
 **Why it matters:** different people need different slices of the same model. Views give each of them a focused, repeatable lens, and nobody has to copy data.
 
-[Views →](/concepts/analysis-and-reporting/views) · [Compare →](/concepts/analysis-and-reporting/compare)
+[Views →](/concepts/analysis-and-reporting/views/overview) · [Compare →](/concepts/analysis-and-reporting/compare/overview)
 
 ## Board
 
@@ -76,7 +76,7 @@ A board is a reporting page. You combine charts, tables, and KPI blocks built fr
 
 **Why it matters:** boards are how results reach stakeholders. Because boards read live from models, they stay current as the plan changes.
 
-[Boards →](/concepts/analysis-and-reporting/boards)
+[Boards →](/concepts/analysis-and-reporting/boards/overview)
 
 ## AI assistant
 

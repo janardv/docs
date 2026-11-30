@@ -6,10 +6,10 @@ icon: pencil
 
 Working with Transactions follows a short cycle. You set up the source and columns, check the records, and then edit or add rows as needed. This page covers each step.
 
-<Frame caption="A Transactions table with its settings open">
+<Frame caption="Transactions with the Connections panel open">
   <img
-    src="/images/start-here/transactions.png"
-    alt="Customers Transactions synced from HubSpot, with rows for each customer and Plan, MRR, and Region columns. The Connections panel on the right shows the Hubspot integration, the Customers query, the run frequency, the Customer Name and MRR variables, the Date Column, and Segment by Plan and Region."
+    src="/images/start-here/transactions-working-with-data.png"
+    alt="Customers Transactions with a Source Hubspot status, Share, a favorite star, and ⋮ in the header. The Connections panel shows Integration Hubspot, Query name Customers, Run Frequency, and Preview under Config, the Customer Name and MRR variables, Date Column Default, and Segment by Plan and Region."
   />
 </Frame>
 
@@ -48,7 +48,13 @@ Click **Add** at the end of the column headers. Choose **Variable** to add a val
 
 From the row menu in the Library, you can **Rename**, **Share**, or **Delete** Transactions. Inside the Transactions, click **Share** in the header to give people access.
 
-The **⋮** menu in the header also lets you **Copy Link**, **Copy to** or **Move to** another space, **Rename**, **View Comments**, or **Delete**.
+## Transactions header actions
+
+The Transactions header includes **Share**, a settings control (source and columns), and a **⋮** menu.
+
+- Settings change how the dataset syncs and maps.
+- The **⋮** menu manages the Transactions page.
+- **Share** opens permissions and, when enabled, **Publish** and **Export**.
 
 <Frame caption="The Transactions header menu">
   <img
@@ -57,10 +63,28 @@ The **⋮** menu in the header also lets you **Copy Link**, **Copy to** or **Mov
   />
 </Frame>
 
-Before you rename or delete Transactions, check which models link to them.
+### ⋮ menu
+
+| Action | What it does |
+| :--- | :--- |
+| **Copy Link** | Copies a URL that opens this Transactions page |
+| **Copy to** | Copies the dataset into another Space |
+| **Move to** | Moves the dataset to another Space (Full Access) |
+| **Rename** | Changes the Transactions title |
+| **View comments** | Opens the [Comments](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration) panel |
+| **Delete** | Removes the Transactions dataset (Full Access) |
+
+Transactions do not expose **History** in the **⋮** menu.
+
+### Share, Publish, and Export
+
+Select **Share** for item access, then open the **Publish** or **Export** tab when those features are enabled. See [Publishing](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing) and [Exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports).
+
+Before you rename or delete Transactions, check which models link to them. For comments on cells, see [Comments and collaboration](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration).
 
 ## Related
 
+- [Comments and collaboration](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration)
 - [Transaction sources](/concepts/data-and-structure/transactions/transaction-types)
 - [Transaction structure](/concepts/data-and-structure/transactions/transaction-structure)
 - [Filters, sorts, and grouping](/concepts/data-and-structure/transactions/filters-sorts-and-grouping)

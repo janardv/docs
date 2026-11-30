@@ -1,5 +1,5 @@
 ---
-title: What is a transaction
+title: Overview
 description: Understand what Transactions hold, how records get into them, and how models use them as actuals.
 icon: circle-question-mark
 sidebarTitle: Overview
@@ -32,13 +32,13 @@ The settings for a Transactions table decide how its columns behave:
 
 - The **Date Column** places each record in a time period.
 - **Variables** are the value fields, such as `MRR` or `Amount`. Each has a type: Number, Currency, Date, Percentage, or Boolean.
-- **Segment by** fields map to [dimensions](/concepts/data-and-structure/dimensions), such as `Region` or `Plan`.
+- **Segment by** fields map to [dimensions](/concepts/data-and-structure/dimensions/overview), such as `Region` or `Plan`.
 
 See [Transaction structure](/concepts/data-and-structure/transactions/transaction-structure) for details.
 
 ## How models use Transactions
 
-You link Transactions to a [model](/concepts/modeling/models) from the model's **Transactions** panel. The model's formulas can then reference the Transactions variables.
+You link Transactions to a [model](/concepts/modeling/models/overview) from the model's **Transactions** panel. The model's formulas can then reference the Transactions variables.
 
 You usually reference them in a variable's **actual formula**. For example, `Revenue` can read `MRR` from `Customers` for each month up to the [Last actual date](/concepts/data-and-structure/time/last-actual-date). After that date, the **planned formula** takes over.
 
@@ -50,6 +50,8 @@ Transactions live in a space, like models and boards. The Library **Transactions
 
 Each Transactions table can have its own saved views. See [Filters, sorts, and grouping](/concepts/data-and-structure/transactions/filters-sorts-and-grouping).
 
+For header **⋮** actions, comments, and Share → Publish / Export, see [Transactions header actions](/concepts/data-and-structure/transactions/working-with-data#transactions-header-actions).
+
 ## Transactions versus models
 
 | Use Transactions for | Use a model for |
@@ -58,10 +60,40 @@ Each Transactions table can have its own saved views. See [Filters, sorts, and g
 | Actuals at their original detail | Planned values after the Last actual date |
 | Reviewing and cleaning source data | Scenarios and what-if analysis |
 
-## Related
+Transactions hold your source records, such as ledger entries, invoices, or CRM deals. Records come from an integration, an uploaded file, or manual entry. Models link to Transactions and use them as actuals.
 
-- [Transaction sources](/concepts/data-and-structure/transactions/transaction-types)
-- [Transaction structure](/concepts/data-and-structure/transactions/transaction-structure)
-- [Linked data](/concepts/data-and-structure/transactions/linked-data)
+You find Transactions in the Library **Transactions** tab or in the space where they live.
+
+## In this section
+
+<Columns cols={2}>
+  <Card title="Transaction sources" icon="list" href="/concepts/data-and-structure/transactions/transaction-types">
+    Bring records in from an integration, a file, or manual entry.
+  </Card>
+  <Card title="Transaction structure" icon="table-properties" href="/concepts/data-and-structure/transactions/transaction-structure">
+    How the Date Column, variables, and Segment by fields shape your records.
+  </Card>
+  <Card title="Working with data" icon="pencil" href="/concepts/data-and-structure/transactions/working-with-data">
+    Set up Transactions, add rows, and edit values.
+  </Card>
+  <Card title="Transaction formulas" icon="sigma" href="/concepts/data-and-structure/transactions/transaction-formulas">
+    Use formulas in individual Transactions cells.
+  </Card>
+  <Card title="Filters, sorts, and grouping" icon="funnel" href="/concepts/data-and-structure/transactions/filters-sorts-and-grouping">
+    Review a slice of records and save it as a view.
+  </Card>
+  <Card title="Linked data" icon="link" href="/concepts/data-and-structure/transactions/linked-data">
+    Link Transactions to models so they feed actual formulas.
+  </Card>
+  <Card title="Transaction best practices" icon="badge-check" href="/concepts/data-and-structure/transactions/transaction-best-practices">
+    Keep source data reliable and safe to reuse.
+  </Card>
+</Columns>
+
+## Related pages
+
 - [How data flows through Oculon](/concepts/core-concepts/how-data-flows-through-oculon)
-- [What is a model](/concepts/modeling/models/what-is-a-model)
+- [What is a model](/concepts/modeling/models/overview)
+- [Dimensions](/concepts/data-and-structure/dimensions/overview)
+- [Models](/concepts/modeling/models/overview)
+- [Last actual date](/concepts/data-and-structure/time/last-actual-date)

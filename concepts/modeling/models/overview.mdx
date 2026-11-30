@@ -1,0 +1,111 @@
+---
+title: Overview
+description: Learn what a model is and how it acts as the core planning workspace in Oculon.
+icon: circle-question-mark
+sidebarTitle: Overview
+---
+
+A model is the core planning workspace in Oculon. You typically open models from Library under the **FP&A** app experience, or create one with **Create Model**. It brings together variables, formulas, time settings, dimensions, scenarios, and linked data so you can build and review planning logic in one place.
+
+<Frame caption="A revenue planning model">
+  <img
+    src="/images/start-here/model-overview.png"
+    alt="Q4 Revenue Planning Model in a Private space, showing the Default View with Inputs, Revenue Calculations, and Outputs sections. Beginning ARR is expanded by Location into New York, London, Remote, Dubai, and Mumbai, with plan formulas, monthly values from Oct'26, a Last actual date marker, and Default Scenario in the toolbar."
+  />
+</Frame>
+
+## What lives in a model
+
+A model usually includes:
+
+- input variables and business assumptions
+- calculated logic and outputs
+- a model date range and time granularity
+- dimensions where extra analysis is needed
+- scenario-ready planning structure
+
+The model is where planning logic becomes reusable. If you build it well once, the same structure can support reporting, scenario review, and board-level communication.
+
+## Model versus other surfaces
+
+Each planning surface in Oculon serves a different purpose:
+
+- use [Transactions](/concepts/data-and-structure/transactions/overview) (documented as Databases) for source records and row-level detail
+- use a [variable](/concepts/data-and-structure/variables/overview) for one metric or assumption inside the model
+- use a [board](/concepts/analysis-and-reporting/boards/overview) to present and monitor results
+- use a [view](/concepts/analysis-and-reporting/views/overview) to filter, group, and compare outputs
+
+The model is the layer that connects those pieces into one planning system.
+
+## Why models matter
+
+A model gives teams one place to define how the business plan should behave. That matters because formulas, reporting, scenario work, and review workflows all depend on the same underlying logic.
+
+## Model header actions
+
+The model header includes **Share**, a **gear** for [Model settings](/concepts/modeling/models/model-settings), and a **⋮** menu for page-level actions.
+
+- The **gear** changes how the model calculates (time range, granularity, and related settings).
+- The **⋮** menu manages the model page (link, Space, rename, history, comments, publish, export, delete).
+- **Share** opens item permissions and, when enabled, the **Publish** and **Export** tabs.
+
+<Frame caption="The model ⋮ menu">
+  <img
+    src="/images/start-here/model-header-options.png"
+    alt="Model header with Share, the settings gear, and the ⋮ menu open, listing Copy Link, Copy to, Move to, Rename, History, View comments, Publish, Export, and Delete"
+  />
+</Frame>
+
+### ⋮ menu
+
+| Action | What it does |
+| :--- | :--- |
+| **Copy Link** | Copies a URL that opens this model (permissions still apply) |
+| **Copy to** | Copies the model into another Space |
+| **Move to** | Moves the model to another Space (Full Access) |
+| **Rename** | Changes the model title (Edit or Full Access) |
+| **History** | Opens [Model History](/concepts/modeling/models/model-history) |
+| **View comments** | Opens the [Comments](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration) panel (requires an active scenario) |
+| **Publish** | Opens the **Publish** tab of the Share dialog ([Publishing](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing)) |
+| **Export** | Opens the **Export** tab of the Share dialog ([Exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports)) |
+| **Delete** | Removes the model (Full Access; confirm after checking dependents) |
+
+### Share, Publish, and Export
+
+Select **Share** in the header:
+
+- **Share** tab — people and access levels inside Oculon
+- **Publish** tab — live web link ([Publishing](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing)); Full Access required to publish
+- **Export** tab — Excel, CSV, JSON, or browser print ([Exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports))
+
+If Publish or Export is missing, the feature is off for the workspace or you are in a view-only header state.
+
+## In this section
+
+<Columns cols={2}>
+  <Card title="Model structure" icon="folder-tree" href="/concepts/modeling/models/model-structure">
+    Sections, variables, helpers, and outputs.
+  </Card>
+  <Card title="Model settings" icon="settings" href="/concepts/modeling/models/model-settings">
+    Date range, granularity, Last actual date, and fiscal assumptions.
+  </Card>
+  <Card title="Model History" icon="clock-fading" href="/concepts/modeling/models/model-history">
+    Preview and restore model checkpoints.
+  </Card>
+  <Card title="Linked models" icon="git-branch" href="/concepts/modeling/models/linked-models">
+    Reuse planning logic across related models.
+  </Card>
+  <Card title="Model best practices" icon="badge-check" href="/concepts/modeling/models/model-best-practices">
+    Keep models clear, scalable, and easy to hand off.
+  </Card>
+</Columns>
+
+## Related pages
+
+- [Comments and collaboration](/concepts/workspace-and-collaboration/sharing-and-permissions/comments-and-collaboration)
+- [Publishing](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing)
+- [Exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports)
+- [Variables](/concepts/data-and-structure/variables/overview)
+- [Time](/concepts/data-and-structure/time/overview)
+- [Formulas](/concepts/modeling/formulas/overview)
+- [Scenarios](/concepts/modeling/scenarios/overview)

@@ -1,22 +1,133 @@
 ---
 title: Comments and collaboration
-description: Use comments to review work together inside Oculon.
+description: Comment on grid cells and board blocks, reply and mention teammates, and manage threads in the Comments panel.
 icon: message-square
 sidebarTitle: Comments
 ---
 
-Comments are most useful when the discussion stays attached to the exact metric, assumption, or report being reviewed.
+Comments keep review attached to the exact cell, metric, or board block under discussion. Use them when you need a decision, clarification, or follow-up without leaving the planning or reporting surface.
 
-Comments are supported on planning and reporting surfaces such as models, boards, Transactions, and dimensions when you have access to those resources.
+Comments are supported on **models**, **Transactions**, **dimensions**, and **boards** when you have access to those resources.
 
-<Frame caption="Comment on a cell">
+## Two commenting surfaces
+
+| Surface | Where comments attach | Typical use |
+| :--- | :--- | :--- |
+| **Grids** — models, Transactions, dimensions | Individual cells (and the thread stays tied to that cell) | Assumptions, inputs, row values, dimension details |
+| **Boards** | Blocks such as KPIs, charts, tables, and text | Narrative review on a decision-ready layout |
+
+Same comment tools apply on both: write, reply, mention, resolve, and review in the Comments panel. Only the anchor (cell vs block) changes.
+
+## Comment on grids (models, Transactions, dimensions)
+
+1. Open the model, Transactions dataset, or dimension.
+2. Select the cell that needs review.
+3. Open comments for that cell (from the cell context or by opening an existing marker).
+4. Write the note, mention people if needed, and send.
+
+Cells with comments show a small corner marker so you can spot open discussion while you scan the grid.
+
+<Frame caption="Writing a comment on a grid cell">
   <img
     src="/images/start-here/workspace-comments-1.png"
-    alt="Inline comment on Average Selling Price mentioning a teammate"
+    alt="Selected model cell with a comment box below it containing the text @Kisan22 Kumavat This seems to be incorrect. Please check., and a send button."
   />
 </Frame>
 
-## Use comments for decisions, not just reactions
+### Comment block options
+
+In the cell (or block) comment popover:
+
+<Frame caption="Thread options in a comment popover">
+  <img
+    src="/images/start-here/workspace-comments-options.png"
+    alt="Comments popover on a model cell with Resolve, Open Comments panel, and thread ⋮ controls in the header. The ⋮ menu is open with Copy link, Resolve, and Delete. A Reply field sits below the comment."
+  />
+</Frame>
+
+| Control | What it does |
+| :--- | :--- |
+| **Resolve** (checkmark) | Marks the thread resolved when the issue is closed |
+| **Open Comments panel** (list icon) | Opens the right-side Comments list for the whole page |
+| **Thread ⋮** | Thread actions: **Copy link**, **Resolve**, and **Delete** |
+| **Comment ⋮** | Actions on one message, such as **Edit** or **Delete** |
+| **Reply** | Adds a follow-up in the same thread |
+
+Edit or delete only when you mean to correct or remove that message. Prefer a reply when the history still matters.
+
+### Replies
+
+1. Open the thread on the cell or block.
+2. Type in **Reply**.
+3. Send to keep the discussion in one place instead of starting a new thread on the same cell.
+
+### Tag teammates
+
+Type `@` and choose a person while writing a comment or reply. Mentions can notify people through [Inbox](/concepts/settings-and-administration/personal-settings/notifications) when notifications are delivered for that event.
+
+Mention the people who must respond. Include scenario, period, or filter context in the text when the cell alone is ambiguous.
+
+## Comment on boards (KPIs, charts, text, and other blocks)
+
+1. Open the board.
+2. Select the block under review—KPI, chart, table, text, or another board card.
+3. Open comments on that block.
+4. Write, reply, mention, and resolve the same way as on grids.
+
+<Frame caption="A comment marker on a board block">
+  <img
+    src="/images/start-here/workspace-comments-boards.png"
+    alt="Q4 2026 Revenue Board with a chart block and a commenter's avatar marker at its top-right corner. A preview card next to the marker shows the author, the time about 2 hours ago, and the comment Add ARR details here."
+  />
+</Frame>
+
+A block with comments shows the commenter's avatar at its top-right corner. Hover the avatar to preview the latest comment, or select it to open the thread.
+
+Keep board comments on the block that carries the decision. Use text blocks for narrative context, and comment on the KPI or chart when the number itself is the open question.
+
+## Open the Comments panel
+
+The Comments panel lists threads for the open page so you can triage without hunting cell by cell.
+
+Ways to open it:
+
+1. Header **⋮** → **View comments** on the open model, board, Transactions, or dimension page
+2. On some dimension layouts, a dedicated comments control in the header
+3. From a comment block — select the list / panel icon in the comment popover header
+4. On boards, start or open a thread from a block handle or text selection, then open the panel from the thread
+
+On **models**, comments need an active scenario. Create or select a scenario before **View comments** is available.
+
+<Frame caption="The Comments panel">
+  <img
+    src="/images/start-here/workspace-comments-2.png"
+    alt="Headcount Planning Model with the Comments panel open on the right. The panel has All and Mentions tabs and thread cards showing the author, time, comment text, a location link such as Default Scenario / Average Headcount, and Reply."
+  />
+</Frame>
+
+### Panel layout
+
+| Part | What it does |
+| :--- | :--- |
+| **All** | Threads on the page |
+| **Mentions** | Threads where you were tagged |
+| **Show / hide resolved** (checkmark in the panel header) | Includes or hides resolved threads |
+| **Close (X)** | Hides the panel |
+
+### Thread cards
+
+Each card shows the author, time, comment text, a **location link** back to the cell or block (for example scenario and variable context on a model), and **Reply**.
+
+Select the location link to jump to the anchored cell or board block.
+
+### Panel and thread actions
+
+- Use **Reply** on a card to continue that thread.
+- Open a thread’s or comment’s **⋮** menu for actions such as edit or delete when available.
+- Resolve from the comment block or thread controls when the work is done.
+- Switch to resolved view from the panel header when you need history on closed items.
+
+## Write comments that close loops
 
 Good comments move work forward. They explain what changed, what needs a response, or what decision is still open.
 
@@ -25,43 +136,31 @@ Use comments when you need to:
 - ask for review on a specific metric or assumption
 - explain why a value changed
 - capture the business context behind a planning choice
-- close the loop on an open question without leaving the model or board
+- close the loop without leaving the model, Transactions, dimension, or board
 
-## Comment on the smallest useful object
-
-Keep the conversation close to the thing being discussed.
-
-- Comment on the specific item under review, not only the broader page.
-- Describe the business question, not just the symptom.
-- Mention the assumption, time period, scenario, or filter context when it matters.
-
-Mentions can notify people through Inbox when notifications are delivered for that event.
-
-<Frame caption="Comments panel">
-  <img
-    src="/images/start-here/workspace-comments-2.png"
-    alt="Comments sidebar with All and Mentions tabs linked to Average Selling Price"
-  />
-</Frame>
+Prefer the smallest useful anchor: the cell or block under review, not only the page title.
 
 ## Keep review cycles structured
 
-Comments work best when they are paired with a clear review surface.
-
-Useful patterns include:
+Pair comments with a clear review surface:
 
 - a named scenario for in-progress planning changes
 - a shared view for one filtered slice
-- a board review for decision-ready output
+- a board for decision-ready output
 
-## Close loops when the work is done
+## When the work is done
 
-- Resolve comments when the issue is closed.
-- Add a final note if the decision changed the model or the expected next step.
-- Start a new thread when the topic changes instead of overloading the old one.
+1. Resolve the thread when the issue is closed.
+2. Add a final note if the decision changed the plan or the next step.
+3. Start a new thread when the topic changes instead of overloading the old one.
 
 ## Related pages
 
+- [Model header actions](/concepts/modeling/models/overview#model-header-actions)
+- [Board header actions](/concepts/analysis-and-reporting/boards/overview#board-header-actions)
+- [Transactions header actions](/concepts/data-and-structure/transactions/working-with-data#transactions-header-actions)
+- [Dimension header actions](/concepts/data-and-structure/dimensions/overview#dimension-header-actions)
 - [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions)
 - [Notifications](/concepts/settings-and-administration/personal-settings/notifications)
-- [Scenario compare](/concepts/analysis-and-reporting/compare/scenario-compare)
+- [Publishing](/concepts/workspace-and-collaboration/sharing-and-permissions/publishing)
+- [Exports](/concepts/workspace-and-collaboration/sharing-and-permissions/exports)

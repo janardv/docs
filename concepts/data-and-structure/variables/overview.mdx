@@ -1,5 +1,5 @@
 ---
-title: What is a variable
+title: Overview
 description: Understand what a variable is, what it's made of, and how it calculates across time.
 icon: circle-question-mark
 sidebarTitle: Overview
@@ -49,9 +49,42 @@ One variable can show both history and forecast. The actual formula usually read
 
 When you move the Last actual date forward, more periods switch to the actual formula. See [Variable behavior](/concepts/data-and-structure/variables/variable-behavior) for details.
 
-## Related
+A variable is one line in a model, such as `New ARR`, `Monthly Churn Rate %`, or `Headcount`. It holds input values, a formula, or both, with a value for every period in the model.
 
-- [Variable types](/concepts/data-and-structure/variables/variable-types)
-- [Variable behavior](/concepts/data-and-structure/variables/variable-behavior)
-- [Formula basics](/concepts/modeling/formulas/formula-basics)
+## In this section
+
+<Columns cols={2}>
+  <Card title="Variable types" icon="list" href="/concepts/data-and-structure/variables/variable-types">
+    Number, Currency, Date, Percentage, and Boolean.
+  </Card>
+  <Card title="Create and edit variables" icon="pencil" href="/concepts/data-and-structure/variables/create-and-edit-variables">
+    Add, rename, and reorder variables in a model.
+  </Card>
+  <Card title="Variable breakdown" icon="layout-grid" href="/concepts/data-and-structure/variables/variable-breakdown">
+    Break a variable down by one or more dimensions.
+  </Card>
+  <Card title="Variable formatting" icon="ruler" href="/concepts/data-and-structure/variables/variable-formatting">
+    Control how values display and aggregate.
+  </Card>
+  <Card title="Variable behavior" icon="activity" href="/concepts/data-and-structure/variables/variable-behavior">
+    How a variable calculates across the Last actual date, overrides, and dimensions.
+  </Card>
+  <Card title="Variable references" icon="link" href="/concepts/data-and-structure/variables/variable-references">
+    Reference variables in formulas, including from linked models.
+  </Card>
+  <Card title="Currency variables" icon="coins" href="/concepts/data-and-structure/variables/currency-and-conversion">
+    Choose the currency a monetary variable displays.
+  </Card>
+  <Card title="Variable best practices" icon="badge-check" href="/concepts/data-and-structure/variables/variable-best-practices">
+    Naming, structure, and shared-logic habits.
+  </Card>
+</Columns>
+
+## Related pages
+
+- [Formula basics](/concepts/modeling/formulas/overview)
 - [How data flows through Oculon](/concepts/core-concepts/how-data-flows-through-oculon)
+- [Core concepts overview](/concepts/core-concepts/core-concepts-overview)
+- [Dimensions](/concepts/data-and-structure/dimensions/overview)
+- [Formulas](/concepts/modeling/formulas/overview)
+- [Models](/concepts/modeling/models/overview)

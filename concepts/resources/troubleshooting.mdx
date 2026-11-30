@@ -18,10 +18,10 @@ Use this hub when something looks wrong. Start with the triage checklist, then o
 
 | Symptom | What to check | Concepts |
 | :--- | :--- | :--- |
-| Wrong or blank values | Formula text, referenced variables, time and scenario context | [Formulas](/concepts/modeling/formulas), [Variables](/concepts/data-and-structure/variables) |
-| Totals disagree with detail | Aggregation, dimensions, and rollups | [Dimensions](/concepts/data-and-structure/dimensions), [Time](/concepts/data-and-structure/time) |
+| Wrong or blank values | Formula text, referenced variables, time and scenario context | [Formulas](/concepts/modeling/formulas/overview), [Variables](/concepts/data-and-structure/variables/overview) |
+| Totals disagree with detail | Aggregation, dimensions, and rollups | [Dimensions](/concepts/data-and-structure/dimensions/overview), [Time](/concepts/data-and-structure/time/overview) |
 | Actuals vs plan look off | Last actual date and planned/actual formulas | [Last actual date](/concepts/data-and-structure/time/last-actual-date) |
-| Unexpected scenario result | Active scenario, overrides, sync, merge direction | [Scenarios](/concepts/modeling/scenarios) |
+| Unexpected scenario result | Active scenario, overrides, sync, merge direction | [Scenarios](/concepts/modeling/scenarios/overview) |
 
 Debug at the model line first. If the source variable is wrong, fix it before chasing board or view formatting.
 
@@ -29,23 +29,23 @@ Debug at the model line first. If the source variable is wrong, fix it before ch
 
 | Symptom | What to check | Concepts |
 | :--- | :--- | :--- |
-| Missing or unexpected records | Source filters, mappings, and refresh/sync status | [Transactions](/concepts/data-and-structure/transactions) |
+| Missing or unexpected records | Source filters, mappings, and refresh/sync status | [Transactions](/concepts/data-and-structure/transactions/overview) |
 | Model and source disagree | Confirm Transactions output before model formulas | [How data flows through Oculon](/concepts/core-concepts/how-data-flows-through-oculon) |
-| View of Transactions looks wrong | Saved filters, sorts, and grouping on the view | [Views](/concepts/analysis-and-reporting/views) |
+| View of Transactions looks wrong | Saved filters, sorts, and grouping on the view | [Views](/concepts/analysis-and-reporting/views/overview) |
 
 ## Integrations and connections
 
 | Symptom | What to check | Concepts |
 | :--- | :--- | :--- |
 | Connector or MCP content missing | Connection status, allowed scope, and workspace AI policy | [Context and connections](/concepts/ai-and-agents/context-and-connections), [Workspace AI](/concepts/ai-and-agents/workspace-ai) |
-| Agent cannot use a connection | Agent permissions and allowed actions | [Custom agents](/concepts/ai-and-agents/custom-agents) |
+| Agent cannot use a connection | Agent permissions and allowed actions | [Custom agents](/concepts/ai-and-agents/custom-agents/overview) |
 
 ## Views and boards
 
 | Symptom | What to check | Concepts |
 | :--- | :--- | :--- |
-| View shows the wrong slice | Filters, compare settings, and underlying model scenario | [Views](/concepts/analysis-and-reporting/views), [Compare](/concepts/analysis-and-reporting/compare) |
-| Board chart or KPI looks wrong | Source view/model, filters, and board card configuration | [Boards](/concepts/analysis-and-reporting/boards) |
+| View shows the wrong slice | Filters, compare settings, and underlying model scenario | [Views](/concepts/analysis-and-reporting/views/overview), [Compare](/concepts/analysis-and-reporting/compare/overview) |
+| Board chart or KPI looks wrong | Source view/model, filters, and board card configuration | [Boards](/concepts/analysis-and-reporting/boards/overview) |
 | Cannot edit a board or view | Item permission vs workspace role | [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions) |
 
 ## Sharing and permissions
@@ -61,7 +61,7 @@ Debug at the model line first. If the source variable is wrong, fix it before ch
 | Symptom | What to check | Concepts |
 | :--- | :--- | :--- |
 | Weak or generic answers | Prompt specificity, available context, knowledge | [AI assistant](/concepts/ai-and-agents/ai-assistant), [Knowledge and memory](/concepts/ai-and-agents/knowledge-and-memory) |
-| Agent blocked or unexpected | Agent instructions, scope, permissions, connections | [Custom agents](/concepts/ai-and-agents/custom-agents) |
+| Agent blocked or unexpected | Agent instructions, scope, permissions, connections | [Custom agents](/concepts/ai-and-agents/custom-agents/overview) |
 | AI features unavailable | Workspace AI settings and plan/usage | [Workspace AI](/concepts/ai-and-agents/workspace-ai), [Billing and usage](/concepts/settings-and-administration/billing-and-usage) |
 
 ## Workspace and account
@@ -75,7 +75,7 @@ Debug at the model line first. If the source variable is wrong, fix it before ch
 
 ## Performance
 
-Large models, wide dimensions, heavy boards, and slow upstream refreshes are common pressure points. Simplify the model or board before adding workarounds. See [Models](/concepts/modeling/models) and [Boards](/concepts/analysis-and-reporting/boards).
+Large models, wide dimensions, heavy boards, and slow upstream refreshes are common pressure points. Simplify the model or board before adding workarounds. See [Models](/concepts/modeling/models/overview) and [Boards](/concepts/analysis-and-reporting/boards/overview).
 
 ## When to escalate
 

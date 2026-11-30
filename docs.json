@@ -63,7 +63,7 @@
     },
     {
       "source": "/docs-new/models/model-organization",
-      "destination": "/concepts/modeling/models"
+      "destination": "/concepts/modeling/models/overview"
     },
     {
       "source": "/docs-new/models/versioning",
@@ -95,11 +95,11 @@
     },
     {
       "source": "/docs-new/views/private-vs-shared-views",
-      "destination": "/concepts/analysis-and-reporting/views"
+      "destination": "/concepts/analysis-and-reporting/views/overview"
     },
     {
       "source": "/docs-new/views/sharing-views",
-      "destination": "/concepts/analysis-and-reporting/views"
+      "destination": "/concepts/analysis-and-reporting/views/overview"
     },
     {
       "source": "/docs-new/views/using-views-on-boards",
@@ -107,7 +107,7 @@
     },
     {
       "source": "/docs-new/views/view-behavior",
-      "destination": "/concepts/analysis-and-reporting/views/what-is-a-view"
+      "destination": "/concepts/analysis-and-reporting/views/overview"
     },
     {
       "source": "/support-docs/admin-guide/audit-logs",
@@ -199,7 +199,7 @@
     },
     {
       "source": "/support-docs/boards/what-is-a-board",
-      "destination": "/concepts/analysis-and-reporting/boards/what-is-a-board"
+      "destination": "/concepts/analysis-and-reporting/boards/overview"
     },
     {
       "source": "/support-docs/custom-agents/agent-actions",
@@ -231,7 +231,7 @@
     },
     {
       "source": "/support-docs/custom-agents/what-are-custom-agents",
-      "destination": "/concepts/ai-and-agents/custom-agents/what-are-custom-agents"
+      "destination": "/concepts/ai-and-agents/custom-agents/overview"
     },
     {
       "source": "/support-docs/databases/database-best-practices",
@@ -251,11 +251,11 @@
     },
     {
       "source": "/support-docs/databases/refresh-and-sync-behavior",
-      "destination": "/concepts/data-and-structure/transactions"
+      "destination": "/concepts/data-and-structure/transactions/overview"
     },
     {
       "source": "/support-docs/databases/what-is-a-database",
-      "destination": "/concepts/data-and-structure/transactions/what-is-a-transaction"
+      "destination": "/concepts/data-and-structure/transactions/overview"
     },
     {
       "source": "/support-docs/databases/working-with-data",
@@ -279,7 +279,7 @@
     },
     {
       "source": "/support-docs/dimensions/what-is-a-dimension",
-      "destination": "/concepts/data-and-structure/dimensions/what-is-a-dimension"
+      "destination": "/concepts/data-and-structure/dimensions/overview"
     },
     {
       "source": "/support-docs/formulas/common-formula-patterns",
@@ -287,7 +287,7 @@
     },
     {
       "source": "/support-docs/formulas/formula-basics",
-      "destination": "/concepts/modeling/formulas/formula-basics"
+      "destination": "/concepts/modeling/formulas/overview"
     },
     {
       "source": "/support-docs/formulas/formula-best-practices",
@@ -343,7 +343,7 @@
     },
     {
       "source": "/support-docs/models/model-organization",
-      "destination": "/concepts/modeling/models"
+      "destination": "/concepts/modeling/models/overview"
     },
     {
       "source": "/support-docs/models/model-settings",
@@ -355,7 +355,7 @@
     },
     {
       "source": "/support-docs/models/what-is-a-model",
-      "destination": "/concepts/modeling/models/what-is-a-model"
+      "destination": "/concepts/modeling/models/overview"
     },
     {
       "source": "/support-docs/scenarios/compare-scenarios",
@@ -379,11 +379,11 @@
     },
     {
       "source": "/support-docs/scenarios/versioning-and-snapshots",
-      "destination": "/concepts/modeling/scenarios"
+      "destination": "/concepts/modeling/scenarios/overview"
     },
     {
       "source": "/support-docs/scenarios/what-is-a-scenario",
-      "destination": "/concepts/modeling/scenarios/what-is-a-scenario"
+      "destination": "/concepts/modeling/scenarios/overview"
     },
     {
       "source": "/support-docs/sharing-and-permissions/comments-and-collaboration",
@@ -435,7 +435,7 @@
     },
     {
       "source": "/support-docs/time/time-in-oculon",
-      "destination": "/concepts/data-and-structure/time/time-in-oculon"
+      "destination": "/concepts/data-and-structure/time/overview"
     },
     {
       "source": "/support-docs/troubleshooting/agent-issues",
@@ -487,7 +487,7 @@
     },
     {
       "source": "/support-docs/variables/what-is-a-variable",
-      "destination": "/concepts/data-and-structure/variables/what-is-a-variable"
+      "destination": "/concepts/data-and-structure/variables/overview"
     },
     {
       "source": "/support-docs/views/compare-in-views",
@@ -499,11 +499,11 @@
     },
     {
       "source": "/support-docs/views/private-vs-shared-views",
-      "destination": "/concepts/analysis-and-reporting/views"
+      "destination": "/concepts/analysis-and-reporting/views/overview"
     },
     {
       "source": "/support-docs/views/view-behavior",
-      "destination": "/concepts/analysis-and-reporting/views/what-is-a-view"
+      "destination": "/concepts/analysis-and-reporting/views/overview"
     },
     {
       "source": "/support-docs/views/view-best-practices",
@@ -511,7 +511,7 @@
     },
     {
       "source": "/support-docs/views/what-is-a-view",
-      "destination": "/concepts/analysis-and-reporting/views/what-is-a-view"
+      "destination": "/concepts/analysis-and-reporting/views/overview"
     },
     {
       "source": "/support-docs/workspace-and-organization/profile-and-preferences",
@@ -547,7 +547,7 @@
     },
     {
       "source": "/concepts/analysis-and-reporting/views/sharing-views",
-      "destination": "/concepts/analysis-and-reporting/views"
+      "destination": "/concepts/analysis-and-reporting/views/overview"
     },
     {
       "source": "/concepts/workspace-and-collaboration/projects-and-tasks",
@@ -604,6 +604,94 @@
     {
       "source": "/concepts/settings-and-administration/security/audit-logs",
       "destination": "/concepts/settings-and-administration/workspace-settings"
+    },
+    {
+      "source": "/concepts/modeling/models",
+      "destination": "/concepts/modeling/models/overview"
+    },
+    {
+      "source": "/concepts/modeling/models/what-is-a-model",
+      "destination": "/concepts/modeling/models/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/transactions",
+      "destination": "/concepts/data-and-structure/transactions/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/transactions/what-is-a-transaction",
+      "destination": "/concepts/data-and-structure/transactions/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/dimensions",
+      "destination": "/concepts/data-and-structure/dimensions/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/dimensions/what-is-a-dimension",
+      "destination": "/concepts/data-and-structure/dimensions/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/variables",
+      "destination": "/concepts/data-and-structure/variables/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/variables/what-is-a-variable",
+      "destination": "/concepts/data-and-structure/variables/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/time",
+      "destination": "/concepts/data-and-structure/time/overview"
+    },
+    {
+      "source": "/concepts/data-and-structure/time/time-in-oculon",
+      "destination": "/concepts/data-and-structure/time/overview"
+    },
+    {
+      "source": "/concepts/modeling/formulas",
+      "destination": "/concepts/modeling/formulas/overview"
+    },
+    {
+      "source": "/concepts/modeling/formulas/formula-basics",
+      "destination": "/concepts/modeling/formulas/overview"
+    },
+    {
+      "source": "/concepts/modeling/scenarios",
+      "destination": "/concepts/modeling/scenarios/overview"
+    },
+    {
+      "source": "/concepts/modeling/scenarios/what-is-a-scenario",
+      "destination": "/concepts/modeling/scenarios/overview"
+    },
+    {
+      "source": "/concepts/analysis-and-reporting/views",
+      "destination": "/concepts/analysis-and-reporting/views/overview"
+    },
+    {
+      "source": "/concepts/analysis-and-reporting/views/what-is-a-view",
+      "destination": "/concepts/analysis-and-reporting/views/overview"
+    },
+    {
+      "source": "/concepts/analysis-and-reporting/compare",
+      "destination": "/concepts/analysis-and-reporting/compare/overview"
+    },
+    {
+      "source": "/concepts/analysis-and-reporting/compare/what-is-a-compare",
+      "destination": "/concepts/analysis-and-reporting/compare/overview"
+    },
+    {
+      "source": "/concepts/analysis-and-reporting/boards",
+      "destination": "/concepts/analysis-and-reporting/boards/overview"
+    },
+    {
+      "source": "/concepts/analysis-and-reporting/boards/what-is-a-board",
+      "destination": "/concepts/analysis-and-reporting/boards/overview"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents",
+      "destination": "/concepts/ai-and-agents/custom-agents/overview"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/what-are-custom-agents",
+      "destination": "/concepts/ai-and-agents/custom-agents/overview"
     }
   ],
   "navigation": {
@@ -629,8 +717,7 @@
                 "group": "Transactions",
                 "expanded": false,
                 "pages": [
-                  "concepts/data-and-structure/transactions",
-                  "concepts/data-and-structure/transactions/what-is-a-transaction",
+                  "concepts/data-and-structure/transactions/overview",
                   "concepts/data-and-structure/transactions/transaction-types",
                   "concepts/data-and-structure/transactions/transaction-structure",
                   "concepts/data-and-structure/transactions/working-with-data",
@@ -644,8 +731,7 @@
                 "group": "Dimensions",
                 "expanded": false,
                 "pages": [
-                  "concepts/data-and-structure/dimensions",
-                  "concepts/data-and-structure/dimensions/what-is-a-dimension",
+                  "concepts/data-and-structure/dimensions/overview",
                   "concepts/data-and-structure/dimensions/create-and-edit-dimensions",
                   "concepts/data-and-structure/dimensions/dimension-values",
                   "concepts/data-and-structure/dimensions/using-dimensions-with-variables",
@@ -657,8 +743,7 @@
                 "group": "Variables",
                 "expanded": false,
                 "pages": [
-                  "concepts/data-and-structure/variables",
-                  "concepts/data-and-structure/variables/what-is-a-variable",
+                  "concepts/data-and-structure/variables/overview",
                   "concepts/data-and-structure/variables/variable-types",
                   "concepts/data-and-structure/variables/create-and-edit-variables",
                   "concepts/data-and-structure/variables/variable-breakdown",
@@ -673,8 +758,7 @@
                 "group": "Time",
                 "expanded": false,
                 "pages": [
-                  "concepts/data-and-structure/time",
-                  "concepts/data-and-structure/time/time-in-oculon",
+                  "concepts/data-and-structure/time/overview",
                   "concepts/data-and-structure/time/last-actual-date",
                   "concepts/data-and-structure/time/time-granularity",
                   "concepts/data-and-structure/time/relative-time",
@@ -691,8 +775,7 @@
                 "group": "Models",
                 "expanded": false,
                 "pages": [
-                  "concepts/modeling/models",
-                  "concepts/modeling/models/what-is-a-model",
+                  "concepts/modeling/models/overview",
                   "concepts/modeling/models/model-structure",
                   "concepts/modeling/models/model-settings",
                   "concepts/modeling/models/model-history",
@@ -704,8 +787,7 @@
                 "group": "Formulas",
                 "expanded": false,
                 "pages": [
-                  "concepts/modeling/formulas",
-                  "concepts/modeling/formulas/formula-basics",
+                  "concepts/modeling/formulas/overview",
                   "concepts/modeling/formulas/formula-editor",
                   "concepts/modeling/formulas/functions",
                   "concepts/modeling/formulas/conditional-logic",
@@ -719,8 +801,7 @@
                 "group": "Scenarios",
                 "expanded": false,
                 "pages": [
-                  "concepts/modeling/scenarios",
-                  "concepts/modeling/scenarios/what-is-a-scenario",
+                  "concepts/modeling/scenarios/overview",
                   "concepts/modeling/scenarios/create-and-manage-scenarios",
                   "concepts/modeling/scenarios/scenario-sync-behavior",
                   "concepts/modeling/scenarios/scenario-overrides",
@@ -738,8 +819,7 @@
                 "group": "Views",
                 "expanded": false,
                 "pages": [
-                  "concepts/analysis-and-reporting/views",
-                  "concepts/analysis-and-reporting/views/what-is-a-view",
+                  "concepts/analysis-and-reporting/views/overview",
                   "concepts/analysis-and-reporting/views/creating-and-configuring-views",
                   "concepts/analysis-and-reporting/views/filters-sorts-and-grouping",
                   "concepts/analysis-and-reporting/views/compare-in-views",
@@ -750,8 +830,7 @@
                 "group": "Compare",
                 "expanded": false,
                 "pages": [
-                  "concepts/analysis-and-reporting/compare",
-                  "concepts/analysis-and-reporting/compare/what-is-a-compare",
+                  "concepts/analysis-and-reporting/compare/overview",
                   "concepts/analysis-and-reporting/compare/scenario-compare",
                   "concepts/analysis-and-reporting/compare/time-compare"
                 ]
@@ -760,8 +839,7 @@
                 "group": "Boards",
                 "expanded": false,
                 "pages": [
-                  "concepts/analysis-and-reporting/boards",
-                  "concepts/analysis-and-reporting/boards/what-is-a-board",
+                  "concepts/analysis-and-reporting/boards/overview",
                   "concepts/analysis-and-reporting/boards/board-layout",
                   "concepts/analysis-and-reporting/boards/charts",
                   "concepts/analysis-and-reporting/boards/chart-types-catalog",
@@ -823,8 +901,7 @@
                 "group": "Custom agents",
                 "expanded": true,
                 "pages": [
-                  "concepts/ai-and-agents/custom-agents",
-                  "concepts/ai-and-agents/custom-agents/what-are-custom-agents",
+                  "concepts/ai-and-agents/custom-agents/overview",
                   "concepts/ai-and-agents/custom-agents/create-a-custom-agent",
                   "concepts/ai-and-agents/custom-agents/agent-context-and-knowledge",
                   "concepts/ai-and-agents/custom-agents/agent-actions",
