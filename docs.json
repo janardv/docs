@@ -855,10 +855,11 @@
                   "concepts/ai-and-agents/ai-assistant/goal-mode",
                   "concepts/ai-and-agents/ai-assistant/approvals-and-checkpoints",
                   "concepts/ai-and-agents/ai-assistant/modeling-with-ai",
-                  "concepts/ai-and-agents/ai-assistant/reporting-with-ai"
+                  "concepts/ai-and-agents/ai-assistant/reporting-with-ai",
+                  "concepts/ai-and-agents/skills",
+                  "concepts/ai-and-agents/knowledge-and-memory"
                 ]
               },
-              "concepts/ai-and-agents/skills",
               {
                 "group": "Custom agents",
                 "pages": [
@@ -866,20 +867,19 @@
                   "concepts/ai-and-agents/custom-agents/create-a-custom-agent",
                   "concepts/ai-and-agents/custom-agents/agent-routines",
                   "concepts/ai-and-agents/custom-agents/agent-permissions",
-                  "concepts/ai-and-agents/custom-agents/agent-activity-and-runs"
+                  "concepts/ai-and-agents/custom-agents/agent-activity-and-runs",
+                  "concepts/ai-and-agents/feed"
                 ]
               },
-              "concepts/ai-and-agents/feed",
-              "concepts/ai-and-agents/knowledge-and-memory",
               {
                 "group": "Context and connections",
                 "pages": [
                   "concepts/ai-and-agents/context-and-connections",
                   "concepts/ai-and-agents/context-and-connections/plugins-and-connectors",
-                  "concepts/ai-and-agents/context-and-connections/mcp"
+                  "concepts/ai-and-agents/context-and-connections/mcp",
+                  "concepts/ai-and-agents/workspace-ai"
                 ]
-              },
-              "concepts/ai-and-agents/workspace-ai"
+              }
             ]
           },
           {
