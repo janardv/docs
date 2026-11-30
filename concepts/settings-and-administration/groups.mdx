@@ -1,0 +1,102 @@
+---
+title: Groups
+description: Create groups of workspace members, add people to them, and share models, boards, and teamspaces with a whole group at once.
+icon: users-round
+---
+
+A group is a named set of workspace members, such as `Finance Team` or `Executive Review`. You share a model, board, or teamspace with the group once, and everyone in it gets that access. When someone joins or leaves the team, you update the group instead of every resource.
+
+<Frame caption="The Groups tab in Users & Groups">
+  <img
+    src="/images/start-here/settings-groups.png"
+    alt="Settings open on Users & Groups under Admin. The Manage Users page has Users, Guests, and Groups tabs, a Search box, and a Create Group button. The Groups tab lists a Product group with Group Name, Teamspace (None), and Members (1 Member) columns."
+  />
+</Frame>
+
+## Who can manage groups
+
+Only a **Workspace Owner** can create, rename, or delete groups and add members. Groups live in **Settings** → **Admin** → **Users & Groups**, on the **Groups** tab. Members don't see the **Admin** section.
+
+Any workspace member can pick a group when they share a resource they have **Full Access** to.
+
+## Create a group
+
+1. Open **Settings** from the profile menu.
+2. Under **Admin**, select **Users & Groups**, then open the **Groups** tab.
+3. Click **Create Group**. A new row named **New Group** appears at the top of the list.
+4. Type a name for the group and press **Enter**. Press **Esc** to cancel.
+
+A group has a name only. Use a stable business name, such as `Finance` or `RevOps`, so people recognize it in the share dialog. Each name must be unique in the workspace, and names are case-sensitive.
+
+## Add members to a group
+
+1. On the **Groups** tab, open the group's **⋮** menu and select **Add Member**.
+2. In the **Add Members to** dialog, type at least two letters of a person's name or email.
+3. Select one or more people from the results.
+4. Click **Add**.
+
+You can add workspace members only. To add someone who isn't in the workspace yet, invite them first. See [Users, guests and invitations](/concepts/settings-and-administration/users-guests-and-invitations).
+
+<Note>
+You can't remove a member from a group in the current product. To change who is in a group, create a new group with the right people and delete the old one.
+</Note>
+
+## Review groups
+
+The **Groups** tab shows each group with:
+
+| Column | What it shows |
+| :--- | :--- |
+| **Group Name** | The group's name. Click it to rename the group. |
+| **Teamspace** | The teamspaces the group belongs to, or **None** |
+| **Members** | How many people are in the group. Open it to see their emails. |
+
+Use **Search** to find a group by name. On the **Users** tab, the **Groups** column shows how many groups each person belongs to.
+
+## Rename or delete a group
+
+From the group's **⋮** menu:
+
+- **Rename** changes the group name. You can also click the name directly.
+- **Delete** removes the group after you confirm.
+
+When you delete a group, its members lose any access they had only through that group. That includes teamspaces and shared models, boards, and Transactions. Access they have individually or through another group stays.
+
+## Share with a group
+
+In a resource's **Share** dialog, start typing a group name. Groups appear in their own **Groups** section above people, with a member count. Choose **Viewer**, **Editor**, or **Full Access**, then click **Share**.
+
+You can share these with a group:
+
+- Models, boards, Transactions, and dimensions
+- Scenarios
+- Custom agents
+
+You can't share a project with a group. Add people to a project one at a time.
+
+See [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions).
+
+## Add a group to a teamspace
+
+Open the teamspace settings, go to **Members**, and add the group the same way you add a person. Give the group the **Teamspace Member** or **Teamspace Owner** role. See [Teamspaces and private space](/concepts/workspace-and-collaboration/teamspaces-and-private-space).
+
+## How group and individual access combine
+
+- **On a resource, the highest access wins.** If you have **Viewer** individually and **Editor** through a group, you can edit.
+- **In a teamspace, your individual role wins.** If you're a **Teamspace Member** directly and a **Teamspace Owner** through a group, you're a member.
+- **Explicit sharing beats teamspace defaults.** An individual or group share on a resource replaces the teamspace's default access for that resource.
+
+Group changes can take a few minutes to reach every resource.
+
+## Good group design
+
+- Build groups around stable teams or functions, not one-off meetings.
+- Keep the number of groups small, so the share dialog stays easy to scan.
+- Review group membership during onboarding and offboarding.
+
+## Related
+
+- [Roles and access](/concepts/settings-and-administration/roles-and-access)
+- [Users, guests and invitations](/concepts/settings-and-administration/users-guests-and-invitations)
+- [Sharing and permissions](/concepts/workspace-and-collaboration/sharing-and-permissions)
+- [Permission inheritance](/concepts/workspace-and-collaboration/sharing-and-permissions/permission-inheritance)

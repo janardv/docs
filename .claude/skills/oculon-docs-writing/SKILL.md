@@ -67,6 +67,7 @@ For any other product term, match `concepts/core-concepts/glossary.mdx`. If a te
 - **One idea per sentence.** Split sentences joined by "and" or "which" when each half is its own point.
 - **Sentence case headings.** "Keep values stable", not "Keep Values Stable".
 - **Bold UI elements** the reader clicks or reads on screen: Click **Settings**, open the **Dimensions** tab.
+- **No bare angle brackets in prose.** MDX treats `<group name>` as a tag and the whole page fails with "A parsing error occurred". Put placeholders in code (`` `<group name>` ``) or reword.
 - **Code formatting** for file names, commands, paths, formula syntax, and literal values: `Region`, `this month`, `docs.json`.
 - **Explain, don't sell.** Avoid "powerful", "seamless", "easily". State what happens.
 - Prefer concrete examples (a `Region` dimension with `EMEA` and `APAC`) over abstract descriptions.

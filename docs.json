@@ -936,6 +936,7 @@
               },
               "concepts/settings-and-administration/users-guests-and-invitations",
               "concepts/settings-and-administration/roles-and-access",
+              "concepts/settings-and-administration/groups",
               {
                 "group": "Billing and usage",
                 "expanded": true,
