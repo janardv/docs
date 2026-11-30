@@ -1,15 +1,15 @@
 ---
 title: Feed
-description: Review the work your agents share, act on items that need you, and discuss results with your team.
+description: See the work your agents finish, spot runs that need you, and keep track of what's done.
 ---
 
 <Info>
   Availability: Feed is in early access. When it is turned on, selecting **Team** in the sidebar opens Feeds. If Team opens Agents instead, Feed is not turned on for your workspace yet. Contact your workspace admin or Oculon support to request access.
 </Info>
 
-Feed is where your [custom agents](/concepts/ai-and-agents/custom-agents) post the work they finish. Each item is a card that summarizes what an agent did, shows the result, and tells you whether you need to act.
+Feed is where your [custom agents](/concepts/ai-and-agents/custom-agents) post the work they finish. Each item is a card that tells you what an agent did, so you can keep up with agent output without opening every run.
 
-Use Feed to keep up with agent output without opening every run.
+Feed opens on Needs you, which shows the cards still waiting on someone. Switch to Done for cards you've resolved, or All to see everything.
 
 <Frame>
   <img
@@ -18,33 +18,21 @@ Use Feed to keep up with agent output without opening every run.
   />
 </Frame>
 
-## What a feed card contains
+## Types of cards
 
-A card starts with a title and a short summary of what the agent did. It can also show key metrics, charts, or tables.
+Most cards are results. When an agent finishes a run, its card shows a title and a short summary of what it found, often with a chart or a few key metrics. If the agent created something, such as a board or a file, the card links to it so you can open it straight from Feed.
 
-If the agent produced files or artifacts, the card lists them with an output status such as ready, pending, or failed. It can link to the resource the agent worked on, such as a board, and show external actions, such as a message the agent wants to post to Slack.
+Some cards are about a run that's waiting on a person, because the agent needs a change approved or has a question. These cards are a single line of text. Open one to go to the run, where you approve or reject the change, or answer the agent. Who can approve depends on the routine's settings. See [Access and approvals](/concepts/ai-and-agents/custom-agents/agent-permissions).
 
-## Cards that need you
+If a run fails, its card is marked Failed. Open it to see what went wrong, then fix the routine and run it again. See [Runs and activity](/concepts/ai-and-agents/custom-agents/agent-activity-and-runs).
 
-Some cards need a person before the agent can continue. These cards are marked Needs you or Pending approval.
+Some routines are set to post a short card even when there's nothing to report, so you know the check ran.
 
-Open the card and review the result and any proposed action. Select **Approve**, or reject the action and optionally add a reason. When nothing is waiting on you, the card shows Nothing needed.
-
-Who can approve depends on the routine's settings. See [Access and approvals](/concepts/ai-and-agents/custom-agents/agent-permissions). To hear about these cards right away, set up your [notifications](/concepts/settings-and-administration/personal-settings/notifications).
-
-## Filter and sort
-
-Feed opens on Needs you, which shows the cards still waiting on someone. Switch to Done for resolved cards, or All to see everything.
-
-Use **Filter by agent** to see updates from one agent, or choose All agents. Use **Sort** to switch between newest and oldest first, and select **Load earlier updates** to see older cards.
-
-## Collaborate on a card
-
-Each card has a collaboration area. You can comment on the result and mention a teammate, or turn the card into a task in a project. Activity shows who has acted on the card.
+To hear about cards that need you right away, set up your [notifications](/concepts/settings-and-administration/personal-settings/notifications).
 
 ## Resolve a card
 
-When you are done with a card, select **Mark resolved**. Resolved cards move to the Done tab. Select **Reopen** on a resolved card if you need to revisit it.
+When you're done with a card, select **Mark resolved**. Resolved cards move to the Done tab. Select **Reopen** on a resolved card if you need to revisit it.
 
 ## Who can see a card
 
