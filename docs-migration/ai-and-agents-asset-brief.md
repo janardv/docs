@@ -41,7 +41,6 @@ Minimal capture list for agent chat, custom agents, and Feed.
 
 | File | Page | What to show |
 |---|---|---|
-| `agent-workspace.png` | `custom-agents.mdx` | An agent's chat with a successful run card and **Agent info** open |
 | `feed-card-detail.png` | `feed.mdx` | One card open with **Approve** and a note |
 
 Optional: `feed-approve.mp4`, about 20 seconds of opening a card, approving it, and marking it resolved.
