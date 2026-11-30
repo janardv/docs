@@ -29,6 +29,7 @@ Minimal capture list for agent chat, custom agents, and Feed.
 | `images/ai-and-agents/skills-drawer.png` | `skills.mdx`, "Find your skills" | Pasted screenshot of the Skills page |
 | `images/ai-and-agents/skills-slash-menu.png` | `skills.mdx`, "Use a skill in chat" | Pasted screenshot of the / menu in chat |
 | `videos/ai-and-agents/modeling-with-ai.mp4` | `ai-assistant/modeling-with-ai.mdx`, intro | `modelling_local.mp4` (audio removed, compressed) |
+| `videos/ai-and-agents/reporting-with-ai.mp4` | `ai-assistant/reporting-with-ai.mdx`, intro | `dashboarding in oculon_local.mp4` (audio removed, compressed) |
 
 ## Recapture later
 
