@@ -1,26 +1,40 @@
 ---
 title: Feed
-description: Use Feed for AI and agent activity updates when the feature is enabled in your environment.
+description: See the work your agents finish, spot runs that need you, and keep track of what's done.
 icon: rss
 ---
 
-**Feed** is a sidebar surface for AI and agent activity updates when the feature is enabled for your workspace.
+<Info>
+  Availability: Feed is in early access. When it is turned on, selecting **Team** in the sidebar opens Feeds. If Team opens Agents instead, Feed is not turned on for your workspace yet. Contact your workspace admin or Oculon support to request access.
+</Info>
 
-## Availability
+Feed is where your [custom agents](/concepts/ai-and-agents/custom-agents) post the work they finish. Each item is a card that tells you what an agent did, so you can keep up with agent output without opening every run.
 
-Feed is feature-flagged (`feeds-enabled`).
+Feed opens on Needs you, which shows the cards still waiting on someone. Switch to Done for cards you've resolved, or All to see everything.
 
-- On by default in local and sandbox environments
-- Off by default in development, staging, and production
+<Frame>
+  <img
+    src="/images/ai-and-agents/feed-list.png"
+    alt="Feed on the Needs you tab, with Done and All tabs, a Sort button, and a filter button. Cards from the Cash Application Analyst and Board generator agents each show the agent, the time, a title, a summary, and, for the revenue alert, a link to open the SaaS P&L and Metrics Model."
+  />
+</Frame>
 
-If you do not see **Feed** in the sidebar, the feature is not available in your environment. Do not treat Feed as generally available across all workspaces.
+## Types of cards
 
-## What Feed is for
+Most cards are results. When an agent finishes a run, its card shows a title and a short summary of what it found, often with a chart or a few key metrics. If the agent created something, such as a board or a file, the card links to it so you can open it straight from Feed.
 
-When available, Feed provides a place to review feed-style activity related to agents and AI workflows. Keep expectations modest until your workspace confirms production availability.
+Some cards are about a run that's waiting on a person, because the agent needs a change approved or has a question. These cards are a single line of text. Open one to go to the run, where you approve or reject the change, or answer the agent. Who can approve depends on the routine's settings. See [Access and approvals](/concepts/ai-and-agents/custom-agents/agent-permissions).
 
-## Related pages
+If a run fails, its card is marked Failed. Open it to see what went wrong, then fix the routine and run it again. See [Runs and activity](/concepts/ai-and-agents/custom-agents/agent-activity-and-runs).
 
-- [Custom agents](/concepts/ai-and-agents/custom-agents/overview)
-- [AI overview](/concepts/ai-and-agents/ai-overview)
-- [Notifications](/concepts/settings-and-administration/personal-settings/notifications)
+Some routines are set to post a short card even when there's nothing to report, so you know the check ran.
+
+To hear about cards that need you right away, set up your [notifications](/concepts/settings-and-administration/personal-settings/notifications).
+
+## Resolve a card
+
+When you're done with a card, select **Mark resolved**. Resolved cards move to the Done tab. Select **Reopen** on a resolved card if you need to revisit it.
+
+## Who can see a card
+
+You see feed cards for agents that are shared with you. If an agent is not shared with anyone else, only you see its cards. To change who can see an agent, update its sharing in [Access and approvals](/concepts/ai-and-agents/custom-agents/agent-permissions).

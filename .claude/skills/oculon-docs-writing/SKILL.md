@@ -19,7 +19,7 @@ Readers are finance and planning people building models. They want to understand
 
 ## Page structure
 
-Frontmatter — every concepts page has `title`, `description`, and `icon`. Add `sidebarTitle` when the title is long or repeats the module name (e.g. title "Dimension values", sidebarTitle "Values").
+Frontmatter — every concepts page has `title` and `description`. Pages inside a sidebar group (for example the pages under **Time** or **Dimensions**) also have an `icon`; top-level pages and group headers have none, so icons line up in one column. Add `sidebarTitle` when the title is long or repeats the module name (e.g. title "Dimension values", sidebarTitle "Values").
 
 ```mdx
 ---
@@ -32,7 +32,7 @@ sidebarTitle: Values
 
 - `title`: sentence case, names the concept (not "How to…" unless it's a task page).
 - `description`: one sentence, starts with a verb ("Understand…", "Learn how…", "Create…"), says what the reader gets.
-- `icon`: a current **Lucide** icon name (the site sets `"icons": {"library": "lucide"}`), consistent with siblings. Every nav page needs one, and so does every `<Card>`. Mintlify renders an unknown name as a blank space, and Lucide has renamed many older names — use `circle-question-mark` not `circle-help`, `triangle-alert` (Mintlify's set doesn't have the newer `triangle-exclamation-point`), `settings` not `gear`, `clock-fading` not `history` (newer names such as `rotate-ccw-clock` may render blank in Mintlify's bundled icon set). Font Awesome names such as `cube` or `sitemap` don't work either. Check names at lucide.dev/icons, or run `python3 .claude/skills/oculon-docs-writing/scripts/check_icons.py`.
+- `icon`: a current **Lucide** icon name (the site sets `"icons": {"library": "lucide"}`), consistent with siblings. Pages inside a sidebar group need one, and so does every `<Card>`; top-level pages don't get one. Mintlify renders an unknown name as a blank space, and Lucide has renamed many older names — use `circle-question-mark` not `circle-help`, `triangle-alert` (Mintlify's set doesn't have the newer `triangle-exclamation-point`), `settings` not `gear`, `clock-fading` not `history` (newer names such as `rotate-ccw-clock` may render blank in Mintlify's bundled icon set). Font Awesome names such as `cube` or `sitemap` don't work either. Check names at lucide.dev/icons, or run `python3 .claude/skills/oculon-docs-writing/scripts/check_icons.py`.
 
 Body pattern used across `concepts/`:
 
@@ -114,7 +114,7 @@ Other components in use: `<Note>` for important caveats (sparingly), `<Columns>`
 
 Quick self-check on the page you wrote:
 
-- Frontmatter has title, description, icon (and sidebarTitle if needed)
+- Frontmatter has title and description, plus an icon only if the page sits inside a sidebar group (and sidebarTitle if needed)
 - Terms match the table above; no "Databases", "actuals cutoff", "daily", "weekly"
 - Headings are sentence case; UI elements bold; literals in code
 - Every image has a `<Frame>`, caption, and descriptive alt

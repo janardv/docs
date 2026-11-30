@@ -10,7 +10,8 @@ Usage (from the repo root):
     python3 .claude/skills/oculon-docs-writing/scripts/check_icons.py [files...]
 
 With no arguments it checks every page in the Concepts, How to guides, and
-Integrations tabs of docs.json. Exits 1 if anything is missing or invalid.
+Integrations tabs of docs.json. In Concepts, pages inside a sidebar group need
+a valid icon and top-level pages must not have one. Exits 1 on any problem.
 """
 import json
 import re
@@ -32,24 +33,32 @@ def lucide_names():
 
 
 def nav_pages():
+    """Return (path, nested) for every page in the checked tabs.
+
+    In the Concepts tab, nested=True when the page sits inside a sidebar group
+    (a group within a tab group) and needs an icon; nested=False for top-level
+    pages, which must not have one (house rule since 2026-11-30). Outside
+    Concepts (tab landing pages), nested=None and icons are optional.
+    """
     nav = json.loads(Path("docs.json").read_text())["navigation"]
     pages = []
 
-    def walk(x):
+    def walk(x, depth, concepts):
         if isinstance(x, str):
-            pages.append(x)
+            pages.append((x + ".mdx", (depth >= 2) if concepts else None))
         elif isinstance(x, dict):
+            d = depth + 1 if "group" in x else depth
             for k in ("pages", "groups"):
                 if k in x:
-                    walk(x[k])
+                    walk(x[k], d, concepts)
         elif isinstance(x, list):
             for i in x:
-                walk(i)
+                walk(i, depth, concepts)
 
     for tab in nav.get("tabs", []):
         if tab.get("tab") in TABS:
-            walk(tab)
-    return [p + ".mdx" for p in pages]
+            walk(tab, 0, tab.get("tab") == "Concepts")
+    return pages
 
 
 def check(f, name, valid, kind):
@@ -62,9 +71,9 @@ def check(f, name, valid, kind):
 
 def main():
     valid = lucide_names()
-    files = sys.argv[1:] or nav_pages()
+    files = [(f, None) for f in sys.argv[1:]] or nav_pages()
     problems = []
-    for f in files:
+    for f, nested in files:
         path = Path(f)
         if not path.exists():
             problems.append(f"{f}: file not found")
@@ -74,8 +83,11 @@ def main():
         fm = parts[1] if len(parts) == 3 else ""
         m = re.search(r"^icon:\s*[\"']?([\w-]+)", fm, re.M)
         if not m:
-            problems.append(f"{f}: no icon in frontmatter")
+            if nested:
+                problems.append(f"{f}: page inside a sidebar group needs an icon")
         else:
+            if nested is False:
+                problems.append(f"{f}: top-level page should not have an icon")
             problems += check(f, m.group(1), valid, "icon")
         for ic in re.findall(r'icon="([\w-]+)"', text):
             problems += check(f, ic, valid, "card icon")

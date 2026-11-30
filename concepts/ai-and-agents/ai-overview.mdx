@@ -1,44 +1,88 @@
 ---
 title: AI overview
-description: Understand how AI fits into Oculon across planning, analysis, and reporting.
-icon: sparkles
+description: Learn how AI works in Oculon, from the AI assistant in chat to custom agents, Feed, memory, and connections.
 ---
 
-AI in Oculon helps you move faster without separating the work from your planning context. The goal is not another tool to manage. The goal is to make modeling, analysis, reporting, and operational guidance easier inside the workspace you already use.
+AI in Oculon works inside your planning workspace. It reads the same models, boards, and Transactions you use, follows the same permissions, and can make changes for you with your approval.
 
-## Where AI can help
+Most people start with the AI assistant, Oculon's built-in chat. Ask it about your models, boards, and Transactions, or ask it to make changes, such as adding variables, building a chart, or drafting a board narrative.
 
-AI is most useful when it helps you:
+<Frame>
+  <video
+    autoPlay
+    muted
+    loop
+    playsInline
+    className="w-full aspect-video"
+    src="/videos/ai-and-agents/ai-assistant-chat.mp4"
+    aria-label="The AI assistant open beside the SaaS P&L model. The user asks for ending ARR, cash balance, and runway, and the assistant answers with figures read from the model."
+  />
+</Frame>
 
-- understand a model faster
-- draft or refine planning logic
-- summarize results for stakeholders
-- navigate large workspaces and connected sources
-- standardize repeatable workflows
+## Open the assistant
 
-## AI surfaces in Oculon
+Press `Cmd + J` on Mac or `Ctrl + J` on Windows. If the assistant is already open, the shortcut focuses the composer.
 
-| Surface | What it is for |
-| :--- | :--- |
-| [AI assistant](/concepts/ai-and-agents/ai-assistant) | Chat help for modeling, reporting, and day-to-day questions |
-| [Workspace AI](/concepts/ai-and-agents/workspace-ai) | Admin defaults, agent access, approvals, and tool policy |
-| [Custom agents](/concepts/ai-and-agents/custom-agents/overview) | Packaged instructions, context, and allowed actions for repeatable jobs |
-| [Context and connections](/concepts/ai-and-agents/context-and-connections) | Connectors and MCP that ground AI in approved sources |
-| [Knowledge and memory](/concepts/ai-and-agents/knowledge-and-memory) | Personal and agent knowledge that stays product-visible |
+You can also select **Start a new chat** at the bottom right of the screen, or open the **Chats** tab in the sidebar to start a new chat or reopen an earlier one.
 
-## Built-in help vs configurable help
+<Frame>
+  <img
+    src="/images/ai-and-agents/ai-assistant-home.png"
+    alt="Oculon with the Chats tab open in the sidebar, listing earlier chats. The main area asks What should we work on? above the chat composer, with suggested prompts for models, dashboards, automations, reports, and databases."
+  />
+</Frame>
 
-There are usually two kinds of AI help:
+Use **Change Layout** in the chat header to switch layouts. Sidebar keeps the chat beside a model or board you have open, Floating gives you a movable window, and Full screen works best for long conversations, plans, and goals.
 
-- **Built-in help** inside the product workflow (the AI assistant)
-- **Configurable help**, such as custom agents and connections to approved external context
+## How the assistant works
 
-## What good AI behavior looks like
+You send a message in a chat mode, such as Ask or Agent, and the assistant reads the resources it needs. In Agent or Goal mode, it then makes the changes you asked for. If a change needs your approval, it pauses and asks first, and you can undo its changes afterward. See [Chat basics](/concepts/ai-and-agents/ai-assistant/chat-basics) for modes and models.
 
-Good AI should stay grounded in workspace context, respect permissions, and make its scope clear. If it gives broad answers without clear context, it is usually not ready to support an important planning decision.
+Treat the assistant's output as a draft. Before you rely on a result, confirm the scenario, time range, aggregation, and business rules it used.
 
-## Related pages
+## Other ways to use AI
 
-- [AI assistant](/concepts/ai-and-agents/ai-assistant)
-- [Custom agents](/concepts/ai-and-agents/custom-agents/overview)
-- [Workspace AI](/concepts/ai-and-agents/workspace-ai)
+When you type the same instructions again and again, save them as a [skill](/concepts/ai-and-agents/skills) and run it from chat with `/`.
+
+[Custom agents](/concepts/ai-and-agents/custom-agents) take over a repeatable job and run it on a schedule. Unlike the assistant, an agent works only with the resources shared with it, and it posts results and approval requests to [Feed](/concepts/ai-and-agents/feed).
+
+[Knowledge and memory](/concepts/ai-and-agents/knowledge-and-memory) covers what AI remembers about you, your projects, and your agents. [Context and connections](/concepts/ai-and-agents/context-and-connections) brings outside tools into Oculon, and lets tools such as Claude, ChatGPT, or Cursor work with Oculon through the [Oculon MCP server](/concepts/ai-and-agents/context-and-connections/mcp). For AI inside a project, see [AI in projects](/concepts/workspace-and-collaboration/projects-and-tasks/ai-in-projects).
+
+## Which one should you use?
+
+For a question or a one-off change, use the assistant. To review the approach before anything changes, use [Plan mode](/concepts/ai-and-agents/ai-assistant/plan-mode). For a larger outcome that takes many steps, use [Goal mode](/concepts/ai-and-agents/ai-assistant/goal-mode). If the same job should run every week or month, build a custom agent.
+
+## How Oculon keeps AI safe
+
+AI can only see and change what you, or the agent, can access. High-risk changes, such as deletes and access changes, always need a person's approval, and you can undo AI changes or restore an earlier checkpoint. See [Approvals and checkpoints](/concepts/ai-and-agents/ai-assistant/approvals-and-checkpoints).
+
+AI use counts toward your workspace's AI Credits. Admins can see usage under **Settings → Admin → Usage**. See [Usage and limits](/concepts/settings-and-administration/billing-and-usage/usage-and-limits).
+
+## In this section
+
+<Columns cols={2}>
+  <Card title="Chat basics" icon="message-circle" href="/concepts/ai-and-agents/ai-assistant/chat-basics">
+    Modes, models, @mentions, attachments, and chat history.
+  </Card>
+  <Card title="What the assistant can do" icon="list-checks" href="/concepts/ai-and-agents/ai-assistant/what-the-assistant-can-do">
+    The modeling, reporting, and data work it can take on.
+  </Card>
+  <Card title="Plan mode" icon="list" href="/concepts/ai-and-agents/ai-assistant/plan-mode">
+    Review an editable plan before the assistant builds.
+  </Card>
+  <Card title="Goal mode" icon="target" href="/concepts/ai-and-agents/ai-assistant/goal-mode">
+    Let the assistant work across many steps until a goal is done.
+  </Card>
+  <Card title="Skills" icon="book-open" href="/concepts/ai-and-agents/skills">
+    Reuse instructions for tasks you run often.
+  </Card>
+  <Card title="Custom agents" icon="bot" href="/concepts/ai-and-agents/custom-agents">
+    Automate repeatable jobs on a schedule.
+  </Card>
+  <Card title="Feed" icon="rss" href="/concepts/ai-and-agents/feed">
+    Review agent results and approvals.
+  </Card>
+  <Card title="Context and connections" icon="plug" href="/concepts/ai-and-agents/context-and-connections">
+    Plugins and the Oculon MCP server.
+  </Card>
+</Columns>

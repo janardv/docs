@@ -147,7 +147,7 @@
     },
     {
       "source": "/support-docs/ai/connectors",
-      "destination": "/concepts/ai-and-agents/context-and-connections"
+      "destination": "/concepts/ai-and-agents/context-and-connections/plugins-and-connectors"
     },
     {
       "source": "/support-docs/ai/mcp",
@@ -159,7 +159,7 @@
     },
     {
       "source": "/support-docs/ai/plan-mode",
-      "destination": "/concepts/ai-and-agents/ai-assistant"
+      "destination": "/concepts/ai-and-agents/ai-assistant/plan-mode"
     },
     {
       "source": "/support-docs/ai/reporting-with-ai",
@@ -167,7 +167,7 @@
     },
     {
       "source": "/support-docs/ai/skills",
-      "destination": "/concepts/ai-and-agents/ai-assistant"
+      "destination": "/concepts/ai-and-agents/skills"
     },
     {
       "source": "/support-docs/boards/board-best-practices",
@@ -203,19 +203,19 @@
     },
     {
       "source": "/support-docs/custom-agents/agent-actions",
-      "destination": "/concepts/ai-and-agents/custom-agents/agent-actions"
+      "destination": "/concepts/ai-and-agents/custom-agents/agent-routines"
     },
     {
       "source": "/support-docs/custom-agents/agent-best-practices",
-      "destination": "/concepts/ai-and-agents/custom-agents/agent-best-practices"
+      "destination": "/concepts/ai-and-agents/custom-agents"
     },
     {
       "source": "/support-docs/custom-agents/agent-connections",
-      "destination": "/concepts/ai-and-agents/custom-agents/agent-connections"
+      "destination": "/concepts/ai-and-agents/custom-agents/create-a-custom-agent"
     },
     {
       "source": "/support-docs/custom-agents/agent-context-and-knowledge",
-      "destination": "/concepts/ai-and-agents/custom-agents/agent-context-and-knowledge"
+      "destination": "/concepts/ai-and-agents/custom-agents/create-a-custom-agent"
     },
     {
       "source": "/support-docs/custom-agents/agent-permissions",
@@ -223,7 +223,7 @@
     },
     {
       "source": "/support-docs/custom-agents/agent-safety-and-review",
-      "destination": "/concepts/ai-and-agents/custom-agents/agent-safety-and-review"
+      "destination": "/concepts/ai-and-agents/custom-agents/agent-permissions"
     },
     {
       "source": "/support-docs/custom-agents/create-a-custom-agent",
@@ -231,7 +231,7 @@
     },
     {
       "source": "/support-docs/custom-agents/what-are-custom-agents",
-      "destination": "/concepts/ai-and-agents/custom-agents/overview"
+      "destination": "/concepts/ai-and-agents/custom-agents"
     },
     {
       "source": "/support-docs/databases/database-best-practices",
@@ -686,12 +686,44 @@
       "destination": "/concepts/analysis-and-reporting/boards/overview"
     },
     {
-      "source": "/concepts/ai-and-agents/custom-agents",
-      "destination": "/concepts/ai-and-agents/custom-agents/overview"
+      "source": "/concepts/ai-and-agents/custom-agents/agent-actions",
+      "destination": "/concepts/ai-and-agents/custom-agents/agent-routines"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/agent-library",
+      "destination": "/concepts/ai-and-agents/custom-agents/create-a-custom-agent"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/agent-connections",
+      "destination": "/concepts/ai-and-agents/custom-agents/create-a-custom-agent"
     },
     {
       "source": "/concepts/ai-and-agents/custom-agents/what-are-custom-agents",
-      "destination": "/concepts/ai-and-agents/custom-agents/overview"
+      "destination": "/concepts/ai-and-agents/custom-agents"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/agent-profile-and-instructions",
+      "destination": "/concepts/ai-and-agents/custom-agents/create-a-custom-agent"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/agent-context-and-knowledge",
+      "destination": "/concepts/ai-and-agents/custom-agents/create-a-custom-agent"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/agent-triggers",
+      "destination": "/concepts/ai-and-agents/custom-agents/agent-routines"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/agent-safety-and-review",
+      "destination": "/concepts/ai-and-agents/custom-agents/agent-permissions"
+    },
+    {
+      "source": "/concepts/ai-and-agents/custom-agents/agent-best-practices",
+      "destination": "/concepts/ai-and-agents/custom-agents"
+    },
+    {
+      "source": "/concepts/ai-and-agents/ai-assistant",
+      "destination": "/concepts/ai-and-agents/ai-overview"
     }
   ],
   "navigation": {
@@ -887,40 +919,40 @@
             "group": "AI and agents",
             "pages": [
               "concepts/ai-and-agents/ai-overview",
-              "concepts/ai-and-agents/workspace-ai",
               {
                 "group": "AI assistant",
-                "expanded": true,
                 "pages": [
-                  "concepts/ai-and-agents/ai-assistant",
+                  "concepts/ai-and-agents/ai-assistant/chat-basics",
+                  "concepts/ai-and-agents/ai-assistant/what-the-assistant-can-do",
+                  "concepts/ai-and-agents/ai-assistant/plan-mode",
+                  "concepts/ai-and-agents/ai-assistant/goal-mode",
+                  "concepts/ai-and-agents/ai-assistant/approvals-and-checkpoints",
                   "concepts/ai-and-agents/ai-assistant/modeling-with-ai",
-                  "concepts/ai-and-agents/ai-assistant/reporting-with-ai"
+                  "concepts/ai-and-agents/ai-assistant/reporting-with-ai",
+                  "concepts/ai-and-agents/skills",
+                  "concepts/ai-and-agents/knowledge-and-memory"
                 ]
               },
               {
                 "group": "Custom agents",
-                "expanded": true,
                 "pages": [
-                  "concepts/ai-and-agents/custom-agents/overview",
+                  "concepts/ai-and-agents/custom-agents",
                   "concepts/ai-and-agents/custom-agents/create-a-custom-agent",
-                  "concepts/ai-and-agents/custom-agents/agent-context-and-knowledge",
-                  "concepts/ai-and-agents/custom-agents/agent-actions",
+                  "concepts/ai-and-agents/custom-agents/agent-routines",
                   "concepts/ai-and-agents/custom-agents/agent-permissions",
-                  "concepts/ai-and-agents/custom-agents/agent-connections",
-                  "concepts/ai-and-agents/custom-agents/agent-safety-and-review",
-                  "concepts/ai-and-agents/custom-agents/agent-best-practices"
+                  "concepts/ai-and-agents/custom-agents/agent-activity-and-runs",
+                  "concepts/ai-and-agents/feed"
                 ]
               },
               {
                 "group": "Context and connections",
-                "expanded": true,
                 "pages": [
                   "concepts/ai-and-agents/context-and-connections",
-                  "concepts/ai-and-agents/context-and-connections/mcp"
+                  "concepts/ai-and-agents/context-and-connections/plugins-and-connectors",
+                  "concepts/ai-and-agents/context-and-connections/mcp",
+                  "concepts/ai-and-agents/workspace-ai"
                 ]
-              },
-              "concepts/ai-and-agents/knowledge-and-memory",
-              "concepts/ai-and-agents/feed"
+              }
             ]
           },
           {
